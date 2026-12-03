@@ -1,0 +1,1344 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>NOOMA Estates – Świadoma sprzedaż nieruchomości | Łódź</title>
+<meta name="description" content="NOOMA Estates to butikowe biuro nieruchomości w Łodzi. Wierzymy, że dobra sprzedaż nie jest dziełem przypadku – jest efektem świadomych decyzji podejmowanych na każdym etapie.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@200;300;400;500;600&family=Nunito+Sans:wght@600;700&display=swap" rel="stylesheet">
+<script>
+/* Jeśli zdjęcie się nie wczyta, pokaż w jego miejscu markowy gradient zamiast ikony błędu. */
+document.addEventListener('error',function(e){if(e.target&&e.target.tagName==='IMG'){e.target.classList.add('imgfail')}},true);
+</script>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='254 312 38 21'%3E%3Crect width='100%25' height='100%25' x='254' y='312' fill='%23919b89'/%3E%3Cpath d='M281.166,313.318 C279.035,313.318 277.048,313.986 275.417,315.251 C274.868,315.677 274.768,316.468 275.194,317.017 C275.620,317.567 276.411,317.666 276.960,317.240 C278.162,316.308 279.577,315.836 281.166,315.836 C285.010,315.836 288.137,318.948 288.137,322.773 C288.137,326.618 285.009,329.747 281.165,329.747 C277.327,329.747 274.398,326.798 274.192,322.732 L274.192,322.685 C274.192,322.659 274.191,322.633 274.189,322.607 C274.075,317.472 269.862,313.331 264.701,313.331 C259.467,313.331 255.210,317.589 255.210,322.822 L255.210,330.957 C255.210,331.652 255.773,332.216 256.468,332.216 C257.164,332.216 257.727,331.652 257.727,330.957 L257.727,322.822 C257.727,318.977 260.855,315.849 264.701,315.849 C268.546,315.849 271.674,318.977 271.674,322.822 C271.674,322.828 271.676,322.833 271.676,322.839 C271.938,328.213 276.017,332.264 281.165,332.264 C286.397,332.264 290.654,328.007 290.654,322.773 C290.654,317.560 286.398,313.318 281.166,313.318 Z' fill='%23f5f1e8'/%3E%3C/svg%3E">
+<style>
+  :root{
+    --green:#919b89;
+    --green-deep:#79836f;
+    --green-soft:#a9b1a1;
+    --cream:#f5f1e8;
+    --cream-2:#efeadf;
+    --ink:#1d1d1b;
+    --gray:#575756;
+    --gray-light:#9d9d9c;
+    --line:rgba(29,29,27,.12);
+    --line-cream:rgba(245,241,232,.22);
+    --max:1240px;
+    --ease:cubic-bezier(.22,.61,.36,1);
+  }
+  *{margin:0;padding:0;box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    font-family:'Montserrat',system-ui,sans-serif;
+    font-weight:300;
+    color:var(--ink);
+    background:var(--cream);
+    line-height:1.7;
+    -webkit-font-smoothing:antialiased;
+    overflow-x:hidden;
+  }
+  h1,h2,h3,h4{font-family:'Nunito Sans',system-ui,sans-serif;font-weight:600;line-height:1.18;letter-spacing:-.015em}
+  p{font-weight:300}
+  a{color:inherit;text-decoration:none}
+  a[onclick],[onclick]{cursor:pointer}
+  img{display:block;max-width:100%}
+  .wrap{max-width:var(--max);margin:0 auto;padding:0 32px}
+  .eyebrow{
+    font-size:.72rem;letter-spacing:.32em;text-transform:uppercase;
+    font-weight:500;color:var(--green-deep);
+  }
+  .eyebrow.light{color:var(--cream)}
+  .center{text-align:center}
+
+  /* ---------- HEADER ---------- */
+  header{
+    position:fixed;top:0;left:0;right:0;z-index:100;
+    transition:background .5s var(--ease), padding .5s var(--ease), box-shadow .5s var(--ease);
+    padding:26px 0;
+  }
+  header.solid{background:var(--cream);box-shadow:0 1px 0 var(--line);padding:16px 0}
+  header.on-hero{padding:26px 0}
+  .nav{display:flex;align-items:center;justify-content:space-between;gap:24px}
+  .brand{display:flex;align-items:center;gap:13px;cursor:pointer}
+  .brand .signet{width:34px;color:var(--ink);transition:color .5s var(--ease)}
+  .brand .word{height:26px;color:var(--ink);transition:color .5s var(--ease),height .5s var(--ease)}
+  header.on-hero .brand .word{height:30px}
+  header.on-hero .brand .signet,header.on-hero .brand .word{color:var(--cream)}
+  .menu{display:flex;align-items:center;gap:34px;list-style:none}
+  .menu a{
+    font-size:.82rem;letter-spacing:.04em;font-weight:400;color:var(--ink);
+    position:relative;padding:6px 0;transition:color .35s var(--ease);
+  }
+  header.on-hero .menu a,header.on-hero .menu .has-sub>a{color:var(--cream)}
+  .menu a::after{
+    content:"";position:absolute;left:0;bottom:0;height:1px;width:0;
+    background:currentColor;transition:width .35s var(--ease);
+  }
+  .menu a:hover::after,.menu a.active::after{width:100%}
+  .has-sub{position:relative}
+  .submenu{
+    position:absolute;top:100%;left:-18px;background:var(--cream);
+    min-width:210px;padding:14px 0;box-shadow:0 18px 50px rgba(29,29,27,.13);
+    opacity:0;visibility:hidden;transform:translateY(8px);
+    transition:all .3s var(--ease);border-top:2px solid var(--green);
+  }
+  .has-sub:hover .submenu{opacity:1;visibility:visible;transform:translateY(0)}
+  .submenu a{display:block;padding:9px 26px;color:var(--ink)!important;font-size:.8rem}
+  .submenu a::after{display:none}
+  .submenu a:hover{background:var(--cream-2)}
+  .btn{
+    display:inline-block;font-size:.78rem;letter-spacing:.08em;font-weight:500;
+    text-transform:uppercase;padding:13px 26px;border:1px solid var(--ink);
+    color:var(--ink);background:transparent;cursor:pointer;
+    transition:all .4s var(--ease);border-radius:0;
+  }
+  .btn:hover{background:var(--ink);color:var(--cream)}
+  .btn.solid{background:var(--green);border-color:var(--green);color:var(--cream)}
+  .btn.solid:hover{background:var(--green-deep);border-color:var(--green-deep)}
+  .btn.ghost-light{border-color:var(--cream);color:var(--cream)}
+  .btn.ghost-light:hover{background:var(--cream);color:var(--ink)}
+  header.on-hero .btn-nav{border-color:var(--cream);color:var(--cream)}
+  header.on-hero .btn-nav:hover{background:var(--cream);color:var(--ink)}
+  .burger{display:none;flex-direction:column;gap:5px;cursor:pointer;background:none;border:none;padding:6px}
+  .burger span{width:24px;height:1.5px;background:var(--ink);transition:.3s var(--ease)}
+  header.on-hero .burger span{background:var(--cream)}
+
+  /* ---------- PAGE SYSTEM ---------- */
+  .page{display:none;animation:fade .7s var(--ease)}
+  .page.active{display:block}
+  @keyframes fade{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+
+  /* ---------- HERO ---------- */
+  .hero{
+    position:relative;min-height:100vh;display:flex;align-items:flex-end;
+    color:var(--cream);overflow:hidden;
+  }
+  .hero-bg{position:absolute;inset:0;z-index:0;background:linear-gradient(135deg,var(--green) 0%,var(--green-deep) 100%)}
+  .card .ph,.article .ph{background:linear-gradient(135deg,var(--green-soft) 0%,var(--green-deep) 100%)}
+  img.imgfail{visibility:hidden}
+  .hero-bg img{width:100%;height:100%;object-fit:cover;animation:slowzoom 18s ease-out forwards}
+  @keyframes slowzoom{from{transform:scale(1.08)}to{transform:scale(1)}}
+  .hero-bg::after{content:"";position:absolute;inset:0;
+    background:linear-gradient(180deg,rgba(29,29,27,.42) 0%,rgba(29,29,27,.18) 38%,rgba(29,29,27,.66) 100%)}
+  .hero-inner{position:relative;z-index:2;width:100%;padding-bottom:8vh;padding-top:140px}
+  .hero h1{
+    font-size:clamp(2.1rem,4.6vw,4rem);font-weight:600;max-width:17ch;
+    letter-spacing:-.015em;margin-bottom:38px;
+  }
+  .hero h1 em{font-style:normal;color:var(--cream)}
+  .hero .lead{font-size:1.02rem;max-width:46ch;color:rgba(245,241,232,.92);margin-bottom:44px;font-weight:300}
+  .hero-cta{display:flex;gap:16px;flex-wrap:wrap}
+  .scroll-hint{
+    position:absolute;bottom:40px;right:44px;left:auto;transform:none;z-index:2;
+    font-size:.68rem;letter-spacing:.3em;text-transform:uppercase;color:rgba(245,241,232,.82);
+    display:flex;flex-direction:column;align-items:center;gap:16px;
+  }
+  .scroll-hint .label{writing-mode:vertical-rl;transform:rotate(180deg)}
+  .scroll-hint .line{width:1px;height:46px;background:rgba(245,241,232,.5);animation:drop 2s var(--ease) infinite}
+  @keyframes drop{0%{transform:scaleY(0);transform-origin:top}50%{transform:scaleY(1);transform-origin:top}50.1%{transform-origin:bottom}100%{transform:scaleY(0);transform-origin:bottom}}
+
+  /* ---------- SECTIONS ---------- */
+  section{position:relative}
+  .sec{padding:120px 0}
+  .sec-sm{padding:88px 0}
+  .sec.green{background:var(--green);color:var(--cream)}
+  .sec.ink{background:var(--ink);color:var(--cream)}
+  .sec.cream2{background:var(--cream-2)}
+  .sec-head{max-width:760px;margin-bottom:64px}
+  .sec-head.center{margin-left:auto;margin-right:auto}
+  .sec-head h2{font-size:clamp(1.7rem,3vw,2.6rem);margin:20px 0 22px;font-weight:600}
+  .sec-head p{color:var(--gray);font-size:1.02rem;max-width:62ch}
+  .sec.green .sec-head p,.sec.ink .sec-head p{color:rgba(245,241,232,.85)}
+  .sec.green .eyebrow,.sec.ink .eyebrow{color:var(--cream)}
+
+  /* reveal */
+  .reveal{opacity:0;transform:translateY(30px);transition:opacity .9s var(--ease),transform .9s var(--ease)}
+  .reveal.in{opacity:1;transform:none}
+  .reveal.d1{transition-delay:.08s}.reveal.d2{transition-delay:.16s}.reveal.d3{transition-delay:.24s}.reveal.d4{transition-delay:.32s}
+
+  /* ---------- 3 FILARY ---------- */
+  .pillars{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--line)}
+  .sec.green .pillars{background:var(--line-cream)}
+  .pillar{background:var(--cream);padding:50px 40px 56px}
+  .sec.green .pillar{background:var(--green)}
+  .pillar .no{font-size:.72rem;letter-spacing:.28em;color:var(--green-deep);font-weight:500}
+  .sec.green .pillar .no{color:var(--cream)}
+  .pillar h3{font-size:1.5rem;margin:18px 0 6px;font-weight:600}
+  .pillar .sub{font-size:.78rem;letter-spacing:.16em;text-transform:uppercase;color:var(--gray-light);margin-bottom:20px;font-weight:500}
+  .sec.green .pillar .sub{color:rgba(245,241,232,.7)}
+  .pillar p{font-size:.92rem;color:var(--gray);line-height:1.75}
+  .sec.green .pillar p{color:rgba(245,241,232,.92)}
+
+  /* ---------- TIMELINE ---------- */
+  .tl-steps{display:flex;justify-content:space-between;gap:8px;margin-bottom:60px;position:relative;flex-wrap:wrap}
+  .tl-steps::before{content:"";position:absolute;top:13px;left:4%;right:4%;height:1px;background:var(--line-cream);z-index:0}
+  .tl-step{position:relative;z-index:1;text-align:center;cursor:pointer;flex:1;min-width:90px}
+  .tl-step .dot{width:13px;height:13px;border-radius:50%;background:var(--green-deep);margin:7px auto 16px;border:3px solid var(--green);transition:.35s var(--ease)}
+  .sec.green .tl-step .dot{background:rgba(245,241,232,.45)}
+  .tl-step.act .dot,.sec.green .tl-step.act .dot{background:var(--cream);transform:scale(1.35)}
+  .tl-step .lbl{font-size:.92rem;letter-spacing:.02em;font-weight:400;color:rgba(245,241,232,.7);transition:.35s var(--ease)}
+  .tl-step.act .lbl{color:var(--cream);font-weight:500}
+  .tl-detail{max-width:640px;margin:0 auto;text-align:center;min-height:120px}
+  .tl-detail .n{font-size:.74rem;letter-spacing:.26em;color:rgba(245,241,232,.6);text-transform:uppercase}
+  .tl-detail h3{font-size:1.9rem;margin:14px 0 18px;font-weight:600}
+  .tl-detail p{color:rgba(245,241,232,.9);font-size:1.05rem}
+
+  /* ---------- SHIFT (jak zmienia sie proces) ---------- */
+  .shifts{display:grid;grid-template-columns:1fr 1fr;gap:1px;background:var(--line);border:1px solid var(--line)}
+  .shift{background:var(--cream);padding:44px 42px}
+  .shift .arrow{font-size:.72rem;letter-spacing:.2em;text-transform:uppercase;color:var(--green-deep);font-weight:500;margin-bottom:14px;display:flex;align-items:center;gap:10px}
+  .shift .arrow b{font-weight:500}
+  .shift h3{font-size:1.28rem;font-weight:600;margin-bottom:12px;letter-spacing:-.01em}
+  .shift p{font-size:.94rem;color:var(--gray)}
+
+  /* ---------- PROPERTY CARDS ---------- */
+  .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:36px}
+  .card{cursor:pointer;background:var(--cream)}
+  .card .ph{overflow:hidden;aspect-ratio:4/5;position:relative}
+  .card .ph img{width:100%;height:100%;object-fit:cover;transition:transform 1.1s var(--ease)}
+  .card:hover .ph img{transform:scale(1.06)}
+  .card .tag{position:absolute;top:16px;left:16px;background:var(--cream);color:var(--ink);font-size:.66rem;letter-spacing:.16em;text-transform:uppercase;padding:7px 13px;font-weight:500}
+  .card .tag.sold{background:var(--ink);color:var(--cream)}
+  .card-body{padding:26px 28px 30px}
+  .card-body .loc{font-size:.72rem;letter-spacing:.18em;text-transform:uppercase;color:var(--green-deep);font-weight:500}
+  .card-body h3{font-size:1.18rem;font-weight:600;margin:9px 0 8px}
+  .card-body .meta{font-size:.85rem;color:var(--gray);display:flex;gap:18px;flex-wrap:wrap;border-top:1px solid var(--line);padding-top:14px;margin-top:14px}
+  .card-body .meta span{display:flex;gap:6px}
+  .card-body .price{font-size:1.05rem;font-weight:400;color:var(--ink);margin-top:14px}
+
+  /* ---------- TESTIMONIALS (carousel) ---------- */
+  .carousel-nav{display:flex;gap:10px}
+  .cbtn{width:50px;height:50px;border:1px solid var(--line);background:transparent;color:var(--ink);font-size:1.1rem;cursor:pointer;transition:.35s var(--ease);display:flex;align-items:center;justify-content:center;font-family:inherit}
+  .cbtn:hover{background:var(--ink);color:var(--cream);border-color:var(--ink)}
+  .quotes{display:flex;gap:30px;overflow-x:auto;scroll-snap-type:x mandatory;scroll-behavior:smooth;-webkit-overflow-scrolling:touch;padding:4px 0 12px;scrollbar-width:none;cursor:grab}
+  .quotes::-webkit-scrollbar{display:none}
+  .quotes.drag{cursor:grabbing;scroll-behavior:auto}
+  .quote{flex:0 0 calc(33.333% - 20px);scroll-snap-align:start;background:var(--cream);padding:40px 36px;border:1px solid var(--line);display:flex;flex-direction:column}
+  .sec.cream2 .quote{background:var(--cream)}
+  .quote .mark{font-size:3.4rem;line-height:.6;color:var(--green-soft);font-weight:500;height:32px}
+  .quote .lead-q{font-size:1.06rem;font-weight:400;margin:14px 0 14px;color:var(--ink);letter-spacing:-.01em;line-height:1.4}
+  .quote p{font-size:.92rem;color:var(--gray);flex:1}
+  .quote .who{margin-top:26px;border-top:1px solid var(--line);padding-top:18px}
+  .quote .who b{font-weight:500;display:block;font-size:.95rem}
+  .quote .who span{font-size:.78rem;letter-spacing:.06em;color:var(--green-deep)}
+
+  /* ---------- CTA STRIP ---------- */
+  .cta-strip{padding:104px 0;background:var(--ink);color:var(--cream);text-align:center}
+  .cta-strip h2{font-size:clamp(1.6rem,3vw,2.5rem);font-weight:600;max-width:24ch;margin:0 auto 18px}
+  .cta-strip p{color:rgba(245,241,232,.78);max-width:54ch;margin:0 auto 36px}
+
+  /* ---------- MANIFEST ---------- */
+  .mani-hero{position:relative;min-height:78vh;display:flex;align-items:center;color:var(--cream);overflow:hidden}
+  .mani-hero .hero-bg::after{background:linear-gradient(180deg,rgba(29,29,27,.55),rgba(29,29,27,.5))}
+  .mani-hero h1{font-size:clamp(2rem,4vw,3.4rem);font-weight:600;max-width:18ch}
+  .mani-hero .n{font-size:.74rem;letter-spacing:.3em;text-transform:uppercase;margin-bottom:24px;color:rgba(245,241,232,.8)}
+  .mani-quote{padding:130px 0;background:var(--green);color:var(--cream);text-align:center}
+  .mani-quote blockquote{font-size:clamp(1.5rem,3vw,2.4rem);font-weight:200;max-width:20ch;margin:0 auto;line-height:1.32;letter-spacing:-.01em}
+  .mani-quote .mark{font-size:4rem;color:rgba(245,241,232,.5);line-height:.4;display:block;margin-bottom:30px}
+  .codex{display:grid;grid-template-columns:1fr 1fr;gap:1px;background:var(--line);border:1px solid var(--line)}
+  .codex-item{background:var(--cream);padding:46px 46px 50px}
+  .codex-item .num{font-size:2.4rem;font-weight:200;color:var(--green-soft);letter-spacing:-.02em}
+  .codex-item h3{font-size:1.22rem;font-weight:600;margin:14px 0 12px;letter-spacing:-.01em;line-height:1.3}
+  .codex-item p{font-size:.94rem;color:var(--gray)}
+
+  /* ---------- PROPERTIES PAGE ---------- */
+  .subhero{padding:180px 0 70px;background:var(--cream-2)}
+  .subhero h1{font-size:clamp(2rem,4vw,3.2rem);font-weight:600;margin:18px 0 18px}
+  .subhero p{max-width:60ch;color:var(--gray)}
+  .filters{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:54px}
+  .filter{font-size:.8rem;letter-spacing:.04em;padding:11px 22px;border:1px solid var(--line);background:transparent;cursor:pointer;transition:.35s var(--ease);font-family:inherit;color:var(--ink);font-weight:400}
+  .filter:hover{border-color:var(--ink)}
+  .filter.active{background:var(--ink);color:var(--cream);border-color:var(--ink)}
+
+  /* ---------- REDAKCJA ---------- */
+  .articles{display:grid;grid-template-columns:repeat(3,1fr);gap:38px}
+  .article{cursor:pointer}
+  .article .ph{aspect-ratio:3/2;overflow:hidden}
+  .article .ph img{width:100%;height:100%;object-fit:cover;transition:transform 1.1s var(--ease)}
+  .article:hover .ph img{transform:scale(1.06)}
+  .article .cat{font-size:.7rem;letter-spacing:.2em;text-transform:uppercase;color:var(--green-deep);font-weight:500;margin-top:22px}
+  .article h3{font-size:1.24rem;font-weight:600;margin:10px 0 10px;letter-spacing:-.01em;line-height:1.35}
+  .article .more{font-size:.78rem;letter-spacing:.1em;text-transform:uppercase;color:var(--ink);font-weight:500;border-bottom:1px solid var(--ink);padding-bottom:3px}
+  .article.feature{grid-column:span 3;display:grid;grid-template-columns:1.1fr 1fr;gap:0;border:1px solid var(--line)}
+  .article.feature .ph{aspect-ratio:auto;height:100%;min-height:340px}
+  .article.feature .txt{padding:54px 56px;display:flex;flex-direction:column;justify-content:center}
+  .article.feature h3{font-size:1.9rem}
+  .article.feature .cat{margin-top:0}
+
+  /* ---------- ARTYKUŁ (pełna treść) ---------- */
+  .art-hero{padding:180px 0 64px;background:var(--cream-2)}
+  .art-back{display:inline-block;font-size:.76rem;letter-spacing:.1em;text-transform:uppercase;font-weight:500;color:var(--green-deep);margin-bottom:26px;transition:color .3s var(--ease)}
+  .art-back:hover{color:var(--ink)}
+  .art-hero h1{font-size:clamp(1.9rem,3.4vw,2.9rem);font-weight:600;margin-top:18px;max-width:26ch}
+  .art-img{max-height:520px;overflow:hidden}
+  .art-img img{width:100%;height:100%;max-height:520px;object-fit:cover}
+  .art-body{max-width:760px;margin:0 auto;padding:72px 32px 110px}
+  .art-body p{margin-bottom:18px;font-size:1rem;color:var(--gray)}
+  .art-body p.lead{font-size:1.16rem;color:var(--ink);line-height:1.65}
+  .art-body h2{font-size:1.45rem;margin:46px 0 16px;letter-spacing:-.01em}
+  .art-body h3{font-size:1.05rem;font-weight:600;margin:30px 0 8px}
+  .art-body ul{margin:0 0 20px 20px;color:var(--gray)}
+  .art-body li{margin-bottom:8px;font-size:.98rem}
+  .art-faq,.art-related{border-top:1px solid var(--line);margin-top:56px;padding-top:14px}
+  .art-related a{display:block;padding:13px 0;border-bottom:1px solid var(--line);font-weight:400;transition:color .3s var(--ease)}
+  .art-related a:hover{color:var(--green-deep)}
+  .art-related .soon{display:block;padding:13px 0;border-bottom:1px solid var(--line);color:var(--gray-light)}
+  .art-persp{background:var(--green);color:var(--cream);padding:44px 46px;margin-top:60px}
+  .art-persp .eyebrow{color:var(--cream)}
+  .art-persp p{color:rgba(245,241,232,.94);margin-bottom:14px}
+  .art-persp p:last-child{margin-bottom:0}
+  @media(max-width:600px){.art-body{padding:56px 22px 84px}.art-persp{padding:34px 26px}}
+
+  /* ---------- CONTACT ---------- */
+  .contact-grid{display:grid;grid-template-columns:1fr 1.1fr;gap:80px;align-items:start}
+  .contact-info .blk{margin-bottom:34px}
+  .contact-info .lbl{font-size:.72rem;letter-spacing:.22em;text-transform:uppercase;color:var(--green-deep);font-weight:500;margin-bottom:12px}
+  .contact-info p,.contact-info a{font-size:1.02rem;color:var(--ink);font-weight:300;line-height:1.85}
+  .contact-info a:hover{color:var(--green-deep)}
+  .socials{display:flex;gap:14px;margin-top:8px}
+  .socials a{width:44px;height:44px;border:1px solid var(--line);display:flex;align-items:center;justify-content:center;transition:.35s var(--ease)}
+  .socials a:hover{background:var(--ink);border-color:var(--ink)}
+  .socials a svg{width:18px;height:18px;color:var(--ink);transition:.35s var(--ease)}
+  .socials a:hover svg{color:var(--cream)}
+  form .row{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+  form label{display:block;font-size:.74rem;letter-spacing:.12em;text-transform:uppercase;color:var(--gray);margin:18px 0 8px;font-weight:500}
+  form input,form textarea{width:100%;background:transparent;border:none;border-bottom:1px solid var(--line);padding:11px 2px;font-family:inherit;font-size:.98rem;color:var(--ink);font-weight:300;transition:border-color .35s var(--ease)}
+  form input:focus,form textarea:focus{outline:none;border-color:var(--green-deep)}
+  form textarea{resize:vertical;min-height:96px}
+  .form-check{display:flex;gap:11px;align-items:flex-start;margin:26px 0 28px;font-size:.78rem;color:var(--gray);line-height:1.6}
+  .form-check input{width:auto;flex-shrink:0;margin-top:4px}
+  .form-note{font-size:.82rem;color:var(--gray);margin-top:18px}
+  .form-ok{display:none;background:var(--green);color:var(--cream);padding:16px 20px;font-size:.9rem;margin-top:20px}
+  .form-err{display:none;background:var(--ink);color:var(--cream);padding:16px 20px;font-size:.9rem;margin-top:20px}
+  .hp{position:absolute!important;left:-9999px;top:auto;width:1px;height:1px;overflow:hidden}
+  .btn[disabled]{opacity:.55;pointer-events:none}
+
+  /* ---------- FOOTER ---------- */
+  footer{background:var(--ink);color:var(--cream);padding:84px 0 36px}
+  .foot-top{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:48px;padding-bottom:60px;border-bottom:1px solid var(--line-cream)}
+  .foot-brand .word{height:24px;color:var(--cream);margin-bottom:22px}
+  .foot-brand p{font-size:.92rem;color:rgba(245,241,232,.62);max-width:34ch;line-height:1.7}
+  .foot-col h4{font-size:.72rem;letter-spacing:.2em;text-transform:uppercase;color:rgba(245,241,232,.55);margin-bottom:20px;font-weight:500}
+  .foot-col a,.foot-col p{display:block;font-size:.9rem;color:rgba(245,241,232,.85);margin-bottom:12px;font-weight:300;cursor:pointer;transition:color .3s var(--ease)}
+  .foot-col a:hover{color:var(--cream)}
+  .foot-bottom{display:flex;justify-content:space-between;align-items:center;padding-top:30px;flex-wrap:wrap;gap:16px}
+  .foot-bottom p,.foot-bottom a{font-size:.78rem;color:rgba(245,241,232,.55);font-weight:300}
+  .foot-bottom a:hover{color:var(--cream)}
+  .foot-socials{margin-top:22px;display:flex;gap:12px}
+  .foot-socials a{display:inline-flex;align-items:center;justify-content:center;width:44px;height:44px;margin:0;padding:0;border:1px solid var(--line-cream)}
+  .foot-socials a svg{width:18px;height:18px;color:rgba(245,241,232,.85)}
+  .foot-socials a:hover{background:var(--cream);border-color:var(--cream)}
+  .foot-socials a:hover svg{color:var(--ink)}
+  .foot-signet{text-align:center;padding-top:56px}
+  .foot-signet svg{width:52px;color:var(--green-soft)}
+  .foot-tag{text-align:center;font-size:clamp(1.1rem,2.4vw,1.7rem);font-weight:200;color:var(--cream);padding:22px 0 8px;max-width:30ch;margin:0 auto;line-height:1.4}
+
+  /* ---------- MODAL ---------- */
+  .modal{position:fixed;inset:0;z-index:200;background:rgba(29,29,27,.6);display:none;align-items:center;justify-content:center;padding:24px;backdrop-filter:blur(4px)}
+  .modal.open{display:flex}
+  .modal-box{background:var(--cream);max-width:720px;width:100%;max-height:86vh;overflow-y:auto;padding:54px 56px}
+  .modal-box h2{font-size:1.8rem;font-weight:600;margin-bottom:8px}
+  .modal-box h4{font-size:1rem;font-weight:500;margin:26px 0 8px}
+  .modal-box p{font-size:.92rem;color:var(--gray);margin-bottom:12px}
+  .modal-close{float:right;cursor:pointer;font-size:1.4rem;color:var(--gray);line-height:1;border:none;background:none}
+
+  /* ---------- RESPONSIVE ---------- */
+  @media(max-width:980px){
+    .pillars,.cards,.articles,.shifts,.codex{grid-template-columns:1fr}
+    .quote{flex-basis:calc(50% - 15px)}
+    .article.feature{grid-column:span 1;grid-template-columns:1fr}
+    .contact-grid{grid-template-columns:1fr;gap:48px}
+    .foot-top{grid-template-columns:1fr 1fr;gap:36px}
+    .menu,.btn-nav{display:none}
+    .burger{display:flex}
+    .sec{padding:84px 0}
+    .codex-item,.pillar,.shift{padding:38px 30px}
+  }
+  @media(max-width:980px){
+    .mobile-menu{position:fixed;inset:0;background:var(--cream);z-index:99;display:flex;flex-direction:column;justify-content:center;padding:40px;transform:translateX(100%);transition:transform .5s var(--ease)}
+    .mobile-menu.open{transform:none}
+    .mobile-menu a{font-size:1.5rem;font-weight:300;padding:14px 0;border-bottom:1px solid var(--line)}
+    .mobile-menu .sub-link{font-size:1rem;padding:10px 0 10px 18px;color:var(--gray)}
+  }
+  @media(min-width:981px){.mobile-menu{display:none}}
+  @media(max-width:600px){
+    .wrap{padding:0 22px}
+    .scroll-hint{display:none}
+    .quote{flex-basis:85%}
+    .hero{min-height:88vh}
+    .hero-inner{padding-top:130px;padding-bottom:64px}
+    .hero-cta{width:100%}
+    .hero-cta .btn{flex:1 1 100%;text-align:center}
+    .hero h1{font-size:2.1rem}
+    .tl-steps{gap:14px;justify-content:flex-start}
+    .tl-steps::before{display:none}
+    .tl-step{flex:0 0 calc(33% - 14px);text-align:left}
+    .modal-box{padding:38px 26px}
+    form .row{grid-template-columns:1fr}
+  }
+.prop-gallery{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:20px 0 28px}.prop-gallery img{width:100%;height:auto;cursor:default}.prop-description ul{padding-left:22px;margin:0 0 18px;color:var(--gray);font-size:.92rem}.prop-description li{margin-bottom:4px}@media(max-width:600px){.prop-gallery{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+
+<!-- ============ HEADER ============ -->
+<header id="header" class="on-hero">
+  <div class="wrap nav">
+    <div class="brand" onclick="go('start')">
+      <svg class="word" viewBox="250 258 343 70"><path transform="matrix(1,0,0,-1,494.8868,259.6878)" d="M0 0C-6.721 0-12.693-3.204-16.517-8.15-20.34-3.204-26.313 0-33.033 0-44.55 0-53.92-9.37-53.92-20.886-53.92-20.952-53.903-21.014-53.9-21.08-53.903-21.143-53.92-21.203-53.92-21.267L-54.061-62.012C-54.068-64.444-52.104-66.422-49.673-66.43H-49.657C-47.232-66.43-45.263-64.469-45.254-62.042L-45.113-21.297C-45.113-21.225-45.131-21.159-45.134-21.088-45.13-21.02-45.113-20.955-45.113-20.886-45.113-14.225-39.694-8.806-33.033-8.806-26.372-8.806-20.953-14.225-20.953-20.886-20.953-21.112-20.919-21.328-20.887-21.545V-31.962C-20.887-34.394-18.915-36.365-16.483-36.365-14.052-36.365-12.08-34.394-12.08-31.962V-21.282C-12.08-21.214-12.097-21.151-12.1-21.084-12.097-21.017-12.08-20.954-12.08-20.886-12.08-14.225-6.661-8.806 0-8.806 6.661-8.806 12.08-14.225 12.08-20.886 12.08-21.112 12.114-21.328 12.146-21.545V-62.054C12.146-64.485 14.118-66.457 16.55-66.457 18.981-66.457 20.953-64.485 20.953-62.054V-21.282C20.953-20.975 20.921-20.676 20.861-20.387 20.593-9.103 11.348 0 0 0M-95.77-.167C-103.222-.167-110.174-2.504-115.875-6.926-117.797-8.416-118.146-11.182-116.656-13.104-115.166-15.025-112.401-15.376-110.479-13.885-106.276-10.626-101.327-8.973-95.77-8.973-82.327-8.973-71.392-19.857-71.392-33.236-71.392-46.684-82.329-57.624-95.773-57.624-109.125-57.624-119.33-47.418-120.146-33.315-120.146-33.289-120.145-33.263-120.145-33.236-120.145-15.002-135.031-.167-153.33-.167-160.781-.167-167.734-2.504-173.436-6.926-175.357-8.416-175.707-11.182-174.217-13.104-172.726-15.025-169.961-15.376-168.039-13.885-163.837-10.626-158.888-8.973-153.33-8.973-139.888-8.973-128.951-19.857-128.951-33.236-128.951-33.24-128.951-33.244-128.951-33.248-128.951-33.316-128.965-33.38-128.962-33.449-128.961-33.467-128.959-33.486-128.958-33.504-129.103-46.828-139.979-57.624-153.334-57.624-166.752-57.624-176.995-47.318-177.722-33.107V-32.927C-177.722-32.835-177.725-32.743-177.73-32.652-178.132-14.695-192.864-.213-210.916-.213-229.22-.213-244.11-15.103-244.11-33.406V-61.856C-244.11-64.288-242.139-66.259-239.707-66.259-237.275-66.259-235.304-64.288-235.304-61.856V-33.406C-235.304-19.959-224.363-9.019-210.916-9.019-197.469-9.019-186.528-19.959-186.528-33.406-186.528-33.439-186.52-33.469-186.519-33.502-185.584-52.277-171.327-66.43-153.334-66.43-140.95-66.43-130.135-59.606-124.433-49.525-118.7-59.769-108.116-66.43-95.773-66.43-77.474-66.43-62.585-51.539-62.585-33.236-62.585-15.002-77.472-.167-95.77-.167M63.032-.213C44.729-.213 29.838-15.103 29.838-33.406V-61.856C29.838-64.288 31.81-66.259 34.241-66.259 36.673-66.259 38.645-64.288 38.645-61.856V-44.977H62.852C65.229-44.977 67.157-43.049 67.157-40.671 67.157-38.292 65.229-36.365 62.852-36.365H38.645V-33.406C38.645-19.959 49.585-9.019 63.032-9.019 76.479-9.019 87.42-19.959 87.42-33.406V-61.856C87.42-64.288 89.392-66.259 91.823-66.259 94.255-66.259 96.227-64.288 96.227-61.856V-33.406C96.227-15.103 81.336-.213 63.032-.213" fill="currentColor"/></svg>
+    </div>
+    <ul class="menu">
+      <li><a data-page="start" onclick="go('start')">Start</a></li>
+      <li><a data-page="manifest" onclick="go('manifest')">Filozofia NOOMA</a></li>
+      <li class="has-sub"><a data-page="nieruchomosci" onclick="go('nieruchomosci')">Nieruchomości</a>
+        <div class="submenu">
+          <a onclick="go('nieruchomosci','mieszkania')">Mieszkania</a>
+          <a onclick="go('nieruchomosci','domy')">Domy</a>
+          <a onclick="go('nieruchomosci','lokale')">Lokale</a>
+          <a onclick="go('nieruchomosci','inwestycje')">Inwestycje</a>
+        </div>
+      </li>
+      <li><a data-page="redakcja" onclick="go('redakcja')">Redakcja NOOMA</a></li>
+      <li><a data-page="kontakt" onclick="go('kontakt')">Kontakt</a></li>
+    </ul>
+    <a class="btn btn-nav" onclick="go('kontakt')">Umów konsultację</a>
+    <button class="burger" onclick="toggleMenu()" aria-label="Menu"><span></span><span></span><span></span></button>
+  </div>
+</header>
+
+<!-- mobile menu -->
+<nav class="mobile-menu" id="mobileMenu">
+  <a onclick="go('start')">Start</a>
+  <a onclick="go('manifest')">Filozofia NOOMA</a>
+  <a onclick="go('nieruchomosci')">Nieruchomości</a>
+  <a class="sub-link" onclick="go('nieruchomosci','mieszkania')">— Mieszkania</a>
+  <a class="sub-link" onclick="go('nieruchomosci','domy')">— Domy</a>
+  <a class="sub-link" onclick="go('nieruchomosci','lokale')">— Lokale</a>
+  <a class="sub-link" onclick="go('nieruchomosci','inwestycje')">— Inwestycje</a>
+  <a onclick="go('redakcja')">Redakcja NOOMA</a>
+  <a onclick="go('kontakt')">Kontakt</a>
+</nav>
+
+<main>
+
+<!-- ============ START ============ -->
+<div class="page active" id="page-start">
+
+  <section class="hero">
+    <div class="hero-bg">
+      <img src="assets/img/hero.jpg" alt="Eleganckie minimalistyczne wnętrze">
+    </div>
+    <div class="wrap hero-inner">
+      <p class="eyebrow light reveal" style="margin-bottom:26px">NOOMA Estates – Łódź</p>
+      <h1 class="reveal d1">Dobra sprzedaż <em>nie jest dziełem przypadku.</em></h1>
+      <p class="lead reveal d2">To efekt świadomie prowadzonego procesu, w którym każda decyzja ma znaczenie.</p>
+      <div class="hero-cta reveal d3">
+        <a class="btn solid" onclick="go('kontakt')">Umów bezpłatną konsultację</a>
+        <a class="btn ghost-light" onclick="go('nieruchomosci')">Zobacz nasze realizacje</a>
+      </div>
+    </div>
+    <div class="scroll-hint"><span class="label">Przewiń</span><span class="line"></span></div>
+  </section>
+
+  <!-- 3 FILARY -->
+  <section class="sec green">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <p class="eyebrow">Na czym się opieramy</p>
+        <h2>Trzy filary NOOMA</h2>
+        <p>Każda decyzja, którą podejmujemy podczas prowadzenia procesu sprzedaży, opiera się na trzech filarach. To one wyznaczają sposób, w jaki działamy i współpracujemy z naszymi klientami.</p>
+      </div>
+      <div class="pillars">
+        <div class="pillar reveal">
+          <span class="no">01</span>
+          <h3>Intencjonalność</h3>
+          <p class="sub">Sposób myślenia</p>
+          <p>Intencjonalność oznacza dla nas, że każda decyzja ma swoje uzasadnienie. Nie podejmujemy działań z przyzwyczajenia ani dlatego, że „tak robi rynek". Zanim rozpoczniemy cały proces, zastanawiamy się, jakie rozwiązania najlepiej odpowiedzą na charakter nieruchomości, sytuację właściciela i oczekiwania przyszłych kupujących. Wierzymy, że skuteczna sprzedaż jest efektem świadomych wyborów, a nie przypadku.</p>
+        </div>
+        <div class="pillar reveal d1">
+          <span class="no">02</span>
+          <h3>Staranność</h3>
+          <p class="sub">Sposób działania</p>
+          <p>Dobra strategia wymaga równie dobrego wykonania. Dlatego z dbałością przygotowujemy każdy etap procesu – analizujemy rynek, weryfikujemy dokumentację, dbamy o jakość prezentacji i koordynujemy przebieg sprzedaży. Zwracamy uwagę na detale, ponieważ to one często decydują o bezpieczeństwie transakcji i jej końcowym efekcie. Dla nas staranność nie oznacza perfekcjonizmu. Oznacza odpowiedzialność.</p>
+        </div>
+        <div class="pillar reveal d2">
+          <span class="no">03</span>
+          <h3>Osobiste zaangażowanie</h3>
+          <p class="sub">Sposób budowania relacji</p>
+          <p>NOOMA to butikowe biuro nieruchomości, dlatego każda współpraca pozostaje osobista. Jesteśmy blisko naszych klientów na każdym etapie procesu – słuchamy, doradzamy, wyjaśniamy i reprezentujemy ich interes z pełnym zaangażowaniem. Wierzymy, że zaufanie buduje się poprzez obecność, dostępność i odpowiedzialność za podejmowane działania.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TIMELINE -->
+  <section class="sec ink">
+    <div class="wrap">
+      <div class="sec-head center reveal">
+        <p class="eyebrow">Proces</p>
+        <h2>Jak wygląda współpraca</h2>
+      </div>
+      <div class="tl-steps reveal" id="tlSteps"></div>
+      <div class="tl-detail reveal" id="tlDetail"></div>
+    </div>
+  </section>
+
+  <!-- SHIFTS -->
+  <section class="sec">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <p class="eyebrow">Wartość procesu</p>
+        <h2>Jak zmienia się proces, gdy prowadzi go NOOMA</h2>
+        <p>Dobrze poprowadzony proces to nie tylko skuteczniejsza sprzedaż. To większy spokój, świadome decyzje i poczucie, że na każdym etapie masz po swojej stronie partnera.</p>
+      </div>
+      <div class="shifts">
+        <div class="shift reveal"><div class="arrow">Z chaosu&nbsp;&nbsp;→&nbsp;&nbsp;<b>do uporządkowanego planu</b></div><h3>Uporządkowany plan</h3><p>Wiesz, od czego zacząć, jakie będą kolejne kroki i dokąd wspólnie zmierzamy.</p></div>
+        <div class="shift reveal d1"><div class="arrow">Z domysłów&nbsp;&nbsp;→&nbsp;&nbsp;<b>do świadomych decyzji</b></div><h3>Świadome decyzje</h3><p>Każda rekomendacja ma swoje uzasadnienie. Wyjaśniamy, analizujemy i doradzamy, abyś podejmował decyzje z pełnym obrazem sytuacji.</p></div>
+        <div class="shift reveal"><div class="arrow">Z prezentowania&nbsp;&nbsp;→&nbsp;&nbsp;<b>do budowania wartości</b></div><h3>Budowanie wartości</h3><p>Pokazujemy nie tylko metraż i układ pomieszczeń, ale przede wszystkim potencjał, który wyróżnia nieruchomość.</p></div>
+        <div class="shift reveal d1"><div class="arrow">Z pojedynczych działań&nbsp;&nbsp;→&nbsp;&nbsp;<b>do spójnej strategii</b></div><h3>Spójna strategia</h3><p>Każdy etap – od przygotowania oferty po negocjacje – jest częścią jednego, przemyślanego procesu.</p></div>
+        <div class="shift reveal" style="grid-column:1/-1"><div class="arrow">Z niepewności&nbsp;&nbsp;→&nbsp;&nbsp;<b>do poczucia bezpieczeństwa</b></div><h3>Poczucie bezpieczeństwa</h3><p>Od pierwszego spotkania aż do przekazania nieruchomości wiesz, co dzieje się na każdym etapie i dlaczego podejmowane są kolejne decyzje.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- HISTORIE SPRZEDAŻY -->
+  <section class="sec cream2">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <p class="eyebrow">Realizacje</p>
+        <h2>Historie sprzedaży</h2>
+        <p>Wybrane nieruchomości, które przeprowadziliśmy przez cały proces – od strategii po przekazanie kluczy.</p>
+      </div>
+      <div class="cards" id="homeCards"></div>
+      <div style="margin-top:48px" class="reveal"><a class="btn" onclick="go('nieruchomosci')">Zobacz wszystkie realizacje</a></div>
+    </div>
+  </section>
+
+  <!-- OPINIE -->
+  <section class="sec">
+    <div class="wrap">
+      <div class="sec-head reveal" style="display:flex;justify-content:space-between;align-items:flex-end;max-width:none;gap:30px;flex-wrap:wrap">
+        <div style="max-width:760px">
+          <p class="eyebrow">Opinie</p>
+          <h2>Najlepiej o współpracy opowiadają osoby, które już przez nią przeszły</h2>
+        </div>
+        <div class="carousel-nav">
+          <button class="cbtn" onclick="slideQuotes(-1)" aria-label="Poprzednia opinia">&#8592;</button>
+          <button class="cbtn" onclick="slideQuotes(1)" aria-label="Następna opinia">&#8594;</button>
+        </div>
+      </div>
+      <div class="quotes reveal" id="quotes"></div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="cta-strip">
+    <div class="wrap reveal">
+      <h2>Nie musisz jeszcze podejmować decyzji o sprzedaży</h2>
+      <p>Czasami wystarczy jedna rozmowa, aby spojrzeć na swoją nieruchomość z nowej perspektywy.</p>
+      <a class="btn ghost-light" onclick="go('kontakt')">Umów bezpłatną konsultację</a>
+    </div>
+  </section>
+
+</div>
+
+<!-- ============ MANIFEST ============ -->
+<div class="page" id="page-manifest">
+  <section class="mani-hero">
+    <div class="hero-bg"><img src="assets/img/filozofia.jpg" alt="Wnętrze"></div>
+    <div class="wrap" style="position:relative;z-index:2">
+      <p class="n reveal">Filozofia NOOMA · 01</p>
+      <h1 class="reveal d1">Dlaczego właśnie NOOMA</h1>
+    </div>
+  </section>
+
+  <section class="sec">
+    <div class="wrap" style="max-width:760px">
+      <p class="reveal" style="font-size:1.3rem;font-weight:300;line-height:1.6;letter-spacing:-.01em">NOOMA powstała z potrzeby stworzenia miejsca, w którym sprzedaż nieruchomości jest procesem opartym na jakości, uważności i świadomych decyzjach. Miejsca, w którym liczy się nie tylko wynik, ale również sposób, w jaki się do niego dochodzi.</p>
+    </div>
+  </section>
+
+  <section class="mani-quote">
+    <div class="wrap reveal">
+      <span class="mark">“</span>
+      <blockquote>Sprzedaż nieruchomości nie zaczyna się od publikacji ogłoszenia. Zaczyna się od zrozumienia miejsca, ludzi i celu. Wszystko inne jest konsekwencją.</blockquote>
+    </div>
+  </section>
+
+  <section class="sec">
+    <div class="wrap">
+      <div class="sec-head reveal"><p class="eyebrow">W co wierzymy</p><h2>Kodeks NOOMA</h2></div>
+      <div class="codex" id="codex"></div>
+    </div>
+  </section>
+
+  <section class="cta-strip">
+    <div class="wrap reveal">
+      <h2>Rozmowa to dobry początek</h2>
+      <p>Jeśli szukasz pośrednika, prawdopodobnie znajdziesz ich wielu. Jeśli szukasz partnera, który przeprowadzi Cię przez sprzedaż świadomie i z pełnym zaangażowaniem – porozmawiajmy.</p>
+      <a class="btn ghost-light" onclick="go('kontakt')">Umów konsultację</a>
+    </div>
+  </section>
+</div>
+
+<!-- ============ NIERUCHOMOŚCI ============ -->
+<div class="page" id="page-nieruchomosci">
+  <section class="subhero">
+    <div class="wrap">
+      <p class="eyebrow reveal">Oferta</p>
+      <h1 class="reveal d1">Nieruchomości</h1>
+      <p class="reveal d2">Każda nieruchomość w naszej ofercie została przygotowana z dbałością o detal i zaprezentowana zgodnie ze swoim charakterem. Wybierz kategorię, która Cię interesuje.</p>
+    </div>
+  </section>
+  <section class="sec" style="padding-top:64px">
+    <div class="wrap">
+      <div class="filters" id="filters"></div>
+      <div class="cards" id="propCards"></div>
+    </div>
+  </section>
+  <section class="cta-strip">
+    <div class="wrap reveal">
+      <h2>Szukasz konkretnej nieruchomości?</h2>
+      <p>Powiedz nam, czego szukasz. Część ofert prezentujemy wyłącznie bezpośrednio zainteresowanym klientom.</p>
+      <a class="btn ghost-light" onclick="go('kontakt')">Skontaktuj się z nami</a>
+    </div>
+  </section>
+</div>
+
+<!-- ============ REDAKCJA ============ -->
+<div class="page" id="page-redakcja">
+  <section class="subhero">
+    <div class="wrap">
+      <p class="eyebrow reveal">Redakcja NOOMA</p>
+      <h1 class="reveal d1">Wiedza, która zmienia sposób sprzedaży</h1>
+      <p class="reveal d2">Praktyczne spojrzenie na to, co naprawdę dzieje się podczas sprzedaży nieruchomości – zanim pojawi się ogłoszenie i długo po nim.</p>
+    </div>
+  </section>
+  <section class="sec" style="padding-top:64px">
+    <div class="wrap"><div class="articles" id="articles"></div></div>
+  </section>
+</div>
+
+<!-- ============ ARTYKUŁ ============ -->
+<div class="page" id="page-artykul">
+  <section class="art-hero">
+    <div class="wrap">
+      <a class="art-back" onclick="go('redakcja')">← Redakcja NOOMA</a>
+      <p class="eyebrow" id="artCat"></p>
+      <h1 id="artTitle"></h1>
+    </div>
+  </section>
+  <div class="art-img" id="artImg"></div>
+  <section><div class="art-body" id="artBody"></div></section>
+  <section class="cta-strip">
+    <div class="wrap">
+      <h2>Zastanawiasz się nad sprzedażą swojej nieruchomości?</h2>
+      <p>Czasami wystarczy jedna rozmowa, aby spojrzeć na swoją nieruchomość z nowej perspektywy.</p>
+      <a class="btn ghost-light" onclick="go('kontakt')">Umów bezpłatną konsultację</a>
+    </div>
+  </section>
+</div>
+
+<!-- ============ KONTAKT ============ -->
+<div class="page" id="page-kontakt">
+  <section class="subhero">
+    <div class="wrap">
+      <p class="eyebrow reveal">Kontakt</p>
+      <h1 class="reveal d1">Porozmawiajmy o Twojej nieruchomości</h1>
+      <p class="reveal d2">Nie musisz jeszcze podejmować decyzji o sprzedaży. Czasami wystarczy jedna rozmowa, aby spojrzeć na swoją nieruchomość z nowej perspektywy.</p>
+    </div>
+  </section>
+  <section class="sec" style="padding-top:72px">
+    <div class="wrap">
+      <div class="contact-grid">
+        <div class="contact-info reveal">
+          <div class="blk">
+            <p class="lbl">Dane firmy</p>
+            <p>NOOMA Estates<br>ul. Czapli 13e<br>91-511 Łódź</p>
+          </div>
+          <div class="blk">
+            <p class="lbl">Kontakt</p>
+            <p><a href="tel:+48502084237">tel. 502 084 237</a><br><a href="mailto:kontakt@noomaestates.pl">kontakt@noomaestates.pl</a></p>
+          </div>
+          <div class="blk">
+            <p class="lbl">Założycielka</p>
+            <p>Marzena Krasińska</p>
+          </div>
+          <div class="blk">
+            <p class="lbl">Social media</p>
+            <div class="socials">
+              <a href="https://www.facebook.com/noomaestates" target="_blank" rel="noopener" aria-label="Facebook"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M22 12c0-5.523-4.477-10-10-10S2 6.477 2 12c0 4.99 3.657 9.128 8.438 9.878v-6.987H7.898V12h2.54V9.797c0-2.506 1.492-3.89 3.777-3.89 1.094 0 2.238.195 2.238.195v2.46h-1.26c-1.243 0-1.63.771-1.63 1.562V12h2.773l-.443 2.89h-2.33v6.988C18.343 21.128 22 16.99 22 12z"/></svg></a>
+              <a href="https://www.instagram.com/noomaestates/" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.16c3.2 0 3.58.01 4.85.07 1.17.05 1.8.25 2.23.41.56.22.96.48 1.38.9.42.42.68.82.9 1.38.16.42.36 1.06.41 2.23.06 1.27.07 1.65.07 4.85s-.01 3.58-.07 4.85c-.05 1.17-.25 1.8-.41 2.23-.22.56-.48.96-.9 1.38-.42.42-.82.68-1.38.9-.42.16-1.06.36-2.23.41-1.27.06-1.65.07-4.85.07s-3.58-.01-4.85-.07c-1.17-.05-1.8-.25-2.23-.41-.56-.22-.96-.48-1.38-.9-.42-.42-.68-.82-.9-1.38-.16-.42-.36-1.06-.41-2.23C2.17 15.58 2.16 15.2 2.16 12s.01-3.58.07-4.85c.05-1.17.25-1.8.41-2.23.22-.56.48-.96.9-1.38.42-.42.82-.68 1.38-.9.42-.16 1.06-.36 2.23-.41C8.42 2.17 8.8 2.16 12 2.16zm0 1.62c-3.15 0-3.52.01-4.76.07-.97.04-1.5.21-1.85.34-.46.18-.8.4-1.15.74-.34.35-.56.69-.74 1.15-.13.35-.3.88-.34 1.85-.06 1.24-.07 1.61-.07 4.76s.01 3.52.07 4.76c.04.97.21 1.5.34 1.85.18.46.4.8.74 1.15.35.34.69.56 1.15.74.35.13.88.3 1.85.34 1.24.06 1.61.07 4.76.07s3.52-.01 4.76-.07c.97-.04 1.5-.21 1.85-.34.46-.18.8-.4 1.15-.74.34-.35.56-.69.74-1.15.13-.35.3-.88.34-1.85.06-1.24.07-1.61.07-4.76s-.01-3.52-.07-4.76c-.04-.97-.21-1.5-.34-1.85-.18-.46-.4-.8-.74-1.15-.35-.34-.69-.56-1.15-.74-.35-.13-.88-.3-1.85-.34-1.24-.06-1.61-.07-4.76-.07zM12 6.85a5.15 5.15 0 100 10.3 5.15 5.15 0 000-10.3zm0 8.49a3.34 3.34 0 110-6.68 3.34 3.34 0 010 6.68zm6.56-8.69a1.2 1.2 0 11-2.4 0 1.2 1.2 0 012.4 0z"/></svg></a>
+            </div>
+          </div>
+        </div>
+        <div class="reveal d1">
+          <form id="contactForm" onsubmit="return submitForm(event)">
+            <div class="row">
+              <div><label for="cf-name">Imię i nazwisko</label><input id="cf-name" type="text" required></div>
+              <div><label for="cf-phone">Telefon</label><input id="cf-phone" type="tel"></div>
+            </div>
+            <label for="cf-email">E-mail</label><input id="cf-email" type="email" required>
+            <label for="cf-msg">Wiadomość</label><textarea id="cf-msg" placeholder="Napisz kilka słów o swojej nieruchomości lub o tym, w czym możemy pomóc." required></textarea>
+            <!-- honeypot: pole niewidoczne dla ludzi, boty je wypełniają -->
+            <div class="hp" aria-hidden="true"><label for="cf-website">Strona www</label><input id="cf-website" name="website" type="text" tabindex="-1" autocomplete="off"></div>
+            <div id="turnstileBox" style="margin-top:22px"></div>
+            <div class="form-check">
+              <input id="cf-rodo" type="checkbox" required>
+              <label for="cf-rodo" style="margin:0;text-transform:none;letter-spacing:0;font-weight:300;color:var(--gray)">Wyrażam zgodę na przetwarzanie moich danych osobowych w celu kontaktu, zgodnie z <a style="color:var(--green-deep);border-bottom:1px solid var(--green-deep)" onclick="openPrivacy()">Polityką prywatności</a>.</label>
+            </div>
+            <button type="submit" class="btn solid" id="formSubmit">Wyślij wiadomość</button>
+            <div class="form-ok" id="formOk">Dziękujemy. Odezwiemy się najszybciej, jak to możliwe.</div>
+            <div class="form-err" id="formErr"></div>
+            <p class="form-note">Odpowiadamy zwykle w ciągu jednego dnia roboczego.</p>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+</div>
+
+<!-- ============ POLITYKA ============ -->
+<div class="page" id="page-polityka">
+  <section class="subhero"><div class="wrap"><p class="eyebrow">Informacje</p><h1>Polityka prywatności</h1></div></section>
+  <section class="sec" style="padding-top:56px"><div class="wrap" style="max-width:760px" id="privacyBody"></div></section>
+</div>
+
+</main>
+
+<!-- ============ FOOTER ============ -->
+<footer>
+  <div class="wrap">
+    <div class="foot-top">
+      <div class="foot-brand">
+        <svg class="word" viewBox="250 258 343 70"><path transform="matrix(1,0,0,-1,494.8868,259.6878)" d="M0 0C-6.721 0-12.693-3.204-16.517-8.15-20.34-3.204-26.313 0-33.033 0-44.55 0-53.92-9.37-53.92-20.886-53.92-20.952-53.903-21.014-53.9-21.08-53.903-21.143-53.92-21.203-53.92-21.267L-54.061-62.012C-54.068-64.444-52.104-66.422-49.673-66.43H-49.657C-47.232-66.43-45.263-64.469-45.254-62.042L-45.113-21.297C-45.113-21.225-45.131-21.159-45.134-21.088-45.13-21.02-45.113-20.955-45.113-20.886-45.113-14.225-39.694-8.806-33.033-8.806-26.372-8.806-20.953-14.225-20.953-20.886-20.953-21.112-20.919-21.328-20.887-21.545V-31.962C-20.887-34.394-18.915-36.365-16.483-36.365-14.052-36.365-12.08-34.394-12.08-31.962V-21.282C-12.08-21.214-12.097-21.151-12.1-21.084-12.097-21.017-12.08-20.954-12.08-20.886-12.08-14.225-6.661-8.806 0-8.806 6.661-8.806 12.08-14.225 12.08-20.886 12.08-21.112 12.114-21.328 12.146-21.545V-62.054C12.146-64.485 14.118-66.457 16.55-66.457 18.981-66.457 20.953-64.485 20.953-62.054V-21.282C20.953-20.975 20.921-20.676 20.861-20.387 20.593-9.103 11.348 0 0 0M-95.77-.167C-103.222-.167-110.174-2.504-115.875-6.926-117.797-8.416-118.146-11.182-116.656-13.104-115.166-15.025-112.401-15.376-110.479-13.885-106.276-10.626-101.327-8.973-95.77-8.973-82.327-8.973-71.392-19.857-71.392-33.236-71.392-46.684-82.329-57.624-95.773-57.624-109.125-57.624-119.33-47.418-120.146-33.315-120.146-33.289-120.145-33.263-120.145-33.236-120.145-15.002-135.031-.167-153.33-.167-160.781-.167-167.734-2.504-173.436-6.926-175.357-8.416-175.707-11.182-174.217-13.104-172.726-15.025-169.961-15.376-168.039-13.885-163.837-10.626-158.888-8.973-153.33-8.973-139.888-8.973-128.951-19.857-128.951-33.236-128.951-33.24-128.951-33.244-128.951-33.248-128.951-33.316-128.965-33.38-128.962-33.449-128.961-33.467-128.959-33.486-128.958-33.504-129.103-46.828-139.979-57.624-153.334-57.624-166.752-57.624-176.995-47.318-177.722-33.107V-32.927C-177.722-32.835-177.725-32.743-177.73-32.652-178.132-14.695-192.864-.213-210.916-.213-229.22-.213-244.11-15.103-244.11-33.406V-61.856C-244.11-64.288-242.139-66.259-239.707-66.259-237.275-66.259-235.304-64.288-235.304-61.856V-33.406C-235.304-19.959-224.363-9.019-210.916-9.019-197.469-9.019-186.528-19.959-186.528-33.406-186.528-33.439-186.52-33.469-186.519-33.502-185.584-52.277-171.327-66.43-153.334-66.43-140.95-66.43-130.135-59.606-124.433-49.525-118.7-59.769-108.116-66.43-95.773-66.43-77.474-66.43-62.585-51.539-62.585-33.236-62.585-15.002-77.472-.167-95.77-.167M63.032-.213C44.729-.213 29.838-15.103 29.838-33.406V-61.856C29.838-64.288 31.81-66.259 34.241-66.259 36.673-66.259 38.645-64.288 38.645-61.856V-44.977H62.852C65.229-44.977 67.157-43.049 67.157-40.671 67.157-38.292 65.229-36.365 62.852-36.365H38.645V-33.406C38.645-19.959 49.585-9.019 63.032-9.019 76.479-9.019 87.42-19.959 87.42-33.406V-61.856C87.42-64.288 89.392-66.259 91.823-66.259 94.255-66.259 96.227-64.288 96.227-61.856V-33.406C96.227-15.103 81.336-.213 63.032-.213" fill="currentColor"/></svg>
+        <p>Sprzedaż nieruchomości w Łodzi oparta na jakości, uważności i świadomych decyzjach. Dbamy nie tylko o efekt końcowy – także o jakość całej drogi, która do niego prowadzi.</p>
+      </div>
+      <div class="foot-col">
+        <h4>Strona</h4>
+        <a onclick="go('start')">Start</a>
+        <a onclick="go('manifest')">Filozofia NOOMA</a>
+        <a onclick="go('nieruchomosci')">Nieruchomości</a>
+        <a onclick="go('redakcja')">Redakcja NOOMA</a>
+        <a onclick="go('kontakt')">Kontakt</a>
+      </div>
+      <div class="foot-col">
+        <h4>Nieruchomości</h4>
+        <a onclick="go('nieruchomosci','mieszkania')">Mieszkania</a>
+        <a onclick="go('nieruchomosci','domy')">Domy</a>
+        <a onclick="go('nieruchomosci','lokale')">Lokale</a>
+        <a onclick="go('nieruchomosci','inwestycje')">Inwestycje</a>
+      </div>
+      <div class="foot-col">
+        <h4>Kontakt</h4>
+        <p>ul. Czapli 13e<br>91-511 Łódź</p>
+        <a href="tel:+48502084237">tel. 502 084 237</a>
+        <a href="mailto:kontakt@noomaestates.pl">kontakt@noomaestates.pl</a>
+        <div class="socials foot-socials">
+          <a href="https://www.facebook.com/noomaestates" target="_blank" rel="noopener" aria-label="Facebook"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M22 12c0-5.523-4.477-10-10-10S2 6.477 2 12c0 4.99 3.657 9.128 8.438 9.878v-6.987H7.898V12h2.54V9.797c0-2.506 1.492-3.89 3.777-3.89 1.094 0 2.238.195 2.238.195v2.46h-1.26c-1.243 0-1.63.771-1.63 1.562V12h2.773l-.443 2.89h-2.33v6.988C18.343 21.128 22 16.99 22 12z"/></svg></a>
+          <a href="https://www.instagram.com/noomaestates/" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.16c3.2 0 3.58.01 4.85.07 1.17.05 1.8.25 2.23.41.56.22.96.48 1.38.9.42.42.68.82.9 1.38.16.42.36 1.06.41 2.23.06 1.27.07 1.65.07 4.85s-.01 3.58-.07 4.85c-.05 1.17-.25 1.8-.41 2.23-.22.56-.48.96-.9 1.38-.42.42-.82.68-1.38.9-.42.16-1.06.36-2.23.41-1.27.06-1.65.07-4.85.07s-3.58-.01-4.85-.07c-1.17-.05-1.8-.25-2.23-.41-.56-.22-.96-.48-1.38-.9-.42-.42-.68-.82-.9-1.38-.13-.35-.3-.88-.34-1.85-.06-1.24-.07-1.61-.07-4.76s.01-3.52.07-4.76c.04-.97.21-1.5.34-1.85.18-.46.4-.8.74-1.15.35-.34.69-.56 1.15-.74.35-.13.88-.3 1.85-.34C8.42 2.17 8.8 2.16 12 2.16zm0 1.62c-3.15 0-3.52.01-4.76.07-.97.04-1.5.21-1.85.34-.46.18-.8.4-1.15.74-.34.35-.56.69-.74 1.15-.13.35-.3.88-.34 1.85-.06 1.24-.07 1.61-.07 4.76s.01 3.52.07 4.76c.04.97.21 1.5.34 1.85.18.46.4.8.74 1.15.35.34.69.56 1.15.74.35.13.88.3 1.85.34 1.24.06 1.61.07 4.76.07s3.52-.01 4.76-.07c.97-.04 1.5-.21 1.85-.34.46-.18.8-.4 1.15-.74.34-.35.56-.69.74-1.15.13-.35.3-.88.34-1.85.06-1.24.07-1.61.07-4.76s-.01-3.52-.07-4.76c-.04-.97-.21-1.5-.34-1.85-.18-.46-.4-.8-.74-1.15-.35-.34-.69-.56-1.15-.74-.35-.13-.88-.3-1.85-.34-1.24-.06-1.61-.07-4.76-.07zM12 6.85a5.15 5.15 0 100 10.3 5.15 5.15 0 000-10.3zm0 8.49a3.34 3.34 0 110-6.68 3.34 3.34 0 010 6.68zm6.56-8.69a1.2 1.2 0 11-2.4 0 1.2 1.2 0 012.4 0z"/></svg></a>
+        </div>
+      </div>
+    </div>
+    <div class="foot-signet"><svg viewBox="254.21 312.32 37.44 20.95"><path d="M281.166,313.318 C279.035,313.318 277.048,313.986 275.417,315.251 C274.868,315.677 274.768,316.468 275.194,317.017 C275.620,317.567 276.411,317.666 276.960,317.240 C278.162,316.308 279.577,315.836 281.166,315.836 C285.010,315.836 288.137,318.948 288.137,322.773 C288.137,326.618 285.009,329.747 281.165,329.747 C277.327,329.747 274.398,326.798 274.192,322.732 L274.192,322.685 C274.192,322.659 274.191,322.633 274.189,322.607 C274.075,317.472 269.862,313.331 264.701,313.331 C259.467,313.331 255.210,317.589 255.210,322.822 L255.210,330.957 C255.210,331.652 255.773,332.216 256.468,332.216 C257.164,332.216 257.727,331.652 257.727,330.957 L257.727,322.822 C257.727,318.977 260.855,315.849 264.701,315.849 C268.546,315.849 271.674,318.977 271.674,322.822 C271.674,322.828 271.676,322.833 271.676,322.839 C271.938,328.213 276.017,332.264 281.165,332.264 C286.397,332.264 290.654,328.007 290.654,322.773 C290.654,317.560 286.398,313.318 281.166,313.318 Z" fill="currentColor" fill-rule="evenodd"/></svg></div>
+    <p class="foot-tag">Dbamy nie tylko o efekt końcowy. Dbamy o jakość całej drogi.</p>
+    <div class="foot-bottom">
+      <p>© <span id="year"></span> NOOMA Estates. Wszelkie prawa zastrzeżone.</p>
+      <a onclick="openPrivacy()">Polityka prywatności</a>
+    </div>
+  </div>
+</footer>
+
+<!-- ============ MODAL (privacy quick + property) ============ -->
+<div class="modal" id="modal">
+  <div class="modal-box">
+    <button class="modal-close" onclick="closeModal()">×</button>
+    <div id="modalBody"></div>
+  </div>
+</div>
+
+<script>
+/* hide any image that fails to load so the brand gradient shows through */
+/* ---------------- DATA ---------------- */
+const timeline=[
+  {t:"Poznaj",d:"Rozpoczynamy od rozmowy i analizy nieruchomości oraz Twoich oczekiwań. To fundament skutecznej strategii sprzedaży."},
+  {t:"Zrozum",d:"Tworzymy indywidualny plan sprzedaży – od wyceny po wybór najlepszych działań marketingowych."},
+  {t:"Przygotuj",d:"Dbamy o każdy detal – od przygotowania nieruchomości, przez profesjonalną sesję zdjęciową, po dopracowaną prezentację oferty."},
+  {t:"Zaprezentuj",d:"Docieramy do właściwych odbiorców dzięki przemyślanemu marketingowi i starannie dobranym kanałom promocji."},
+  {t:"Negocjuj",d:"Dbamy nie tylko o uzyskanie satysfakcjonujących warunków, ale również o spokojny przebieg negocjacji i atmosferę sprzyjającą podjęciu dobrej decyzji."},
+  {t:"Przekaż",d:"Koordynujemy formalności i czuwamy nad bezpiecznym przebiegiem transakcji aż do przekazania nieruchomości nowemu właścicielowi."}
+];
+
+const codex=[
+  ["01","Twoja nieruchomość nie jest kolejną ofertą.","Dlatego każda zasługuje na indywidualną strategię, dopasowaną do jej charakteru i celu sprzedaży."],
+  ["02","Najpierw rozumiemy Twój cel.","Najpierw słuchamy, poznajemy potrzeby i oczekiwania. Dopiero później proponujemy rozwiązania."],
+  ["03","Strategia wyprzedza działanie.","Nie publikujemy ofert dla samej publikacji. Każdy etap poprzedza świadoma decyzja."],
+  ["04","Estetyka ma znaczenie.","To, jak prezentowana jest nieruchomość, wpływa na sposób, w jaki jest odbierana."],
+  ["05","Jakość kryje się w detalach.","To właśnie drobne elementy często decydują o zaufaniu i efekcie końcowym."],
+  ["06","Partner, nie tylko pośrednik.","Sprzedaż trwa chwilę. Zaufanie zostaje na lata."],
+  ["07","Transparentność daje spokój.","Jasna komunikacja i uczciwe informacje są podstawą każdej współpracy."],
+  ["08","Negocjujemy z myślą o Twoim interesie.","Każda decyzja powinna przybliżać do najlepszego możliwego rezultatu."],
+  ["09","Każda decyzja ma uzasadnienie.","Nie działamy schematami. Wyjaśniamy, doradzamy i wspólnie podejmujemy świadome decyzje."],
+  ["10","Współpraca zostaje w pamięci.","Dobrze poprowadzony proces kończy się podpisaniem aktu notarialnego. To sposób, w jaki przechodzimy przez cały proces, ma dla nas największe znaczenie."]
+];
+
+const props=[
+  {"cat": "domy", "sold": false, "loc": "Łódź · Rogi", "title": "Gotowy do zamieszkania dom z ogrodem przy Lesie Łagiewnickim", "area": "98,2 m²", "rooms": "4 pokoje", "price": "1 390 000 zł", "extra": "W pełni urządzony", "img": "assets/img/oferta-dom-rogi-01.jpg", "gallery": ["assets/img/oferta-dom-rogi-02.jpg", "assets/img/oferta-dom-rogi-03.jpg", "assets/img/oferta-dom-rogi-04.jpg", "assets/img/oferta-dom-rogi-05.jpg", "assets/img/oferta-dom-rogi-06.jpg"], "video": "assets/video/dom-rogi.mp4", "descriptionHTML": "<p>Gotowy do zamieszkania dom z prywatnym ogrodem, położony na Rogach w jednej z najbardziej zielonych i cenionych części Łodzi, w sąsiedztwie Lasu Łagiewnickiego.</p>\n<p>Dom w zabudowie bliźniaczej o powierzchni 98,2 m², położony przy ul. Klimczaka 3, na zamkniętym osiedlu Wczasowa Łagiewniki Park. To propozycja dla osób, które szukają prywatnej przestrzeni, a jednocześnie zależy im na spokojnym otoczeniu, bliskości natury i wygodnym dostępie do miasta.</p>\n<p><strong>98,2 m² | 4 pokoje | działka 223 m² | 1 390 000 zł</strong></p>\n<p>Dom został wybudowany w 2018 roku i jest w pełni urządzony. Nie wymaga prac wykończeniowych – można wprowadzić się od razu.</p><p>Wnętrza wykończono z wykorzystaniem wysokiej jakości materiałów. Zastosowano m.in. płytki Marazzi, dębowe okładziny schodów, blaty z naturalnego kamienia oraz meble wykonane na wymiar.</p><p>Dom wyposażony jest w instalację gazową oraz ogrzewanie podłogowe w całym domu.</p>\n<h4>PRZESTRONNA OTWARTA STREFA DZIENNA</h4><p>Parter został zaprojektowany jako wygodna, otwarta przestrzeń do wspólnego życia. Jego sercem jest salon z aneksem kuchennym o powierzchni 35 m², z bezpośrednim wyjściem do prywatnego ogrodu. To przestronna i funkcjonalna strefa dzienna, z miejscem zarówno na część wypoczynkową, jak i jadalnię.</p>\n<h4>PARTER</h4><ul><li>przedsionek 3,75 m²</li><li>salon z aneksem kuchennym 35 m²</li><li>łazienka z prysznicem 2,7 m²</li><li>praktyczny schowek 1,15 m²</li></ul>\n<h4>PIĘTRO</h4><p>Piętro stanowi prywatną część domu. Znajdują się tutaj trzy niezależne sypialnie, druga łazienka oraz dodatkowy schowek.</p><ul><li>sypialnia 11,04 m²</li><li>sypialnia 12,07 m²</li><li>sypialnia główna 18,53 m²</li><li>łazienka 5,06 m²</li><li>hol 3,39 m²</li><li>schowek 1,49 m²</li></ul><p>Największa, ponad 18-metrowa sypialnia daje komfortową przestrzeń na główną sypialnię z dodatkową zabudową. Dwa schowki – po jednym na każdej kondygnacji – zapewniają dodatkową przestrzeń do przechowywania.</p>\n<h4>PRYWATNY OGRÓD I 2 MIEJSCA POSTOJOWE</h4><p>Dom znajduje się na działce o powierzchni 223 m². Z salonu wychodzimy bezpośrednio do prywatnego ogrodu, który stanowi naturalne przedłużenie części dziennej domu. Do nieruchomości przynależą również 2 miejsca postojowe oraz zabudowana wiata o powierzchni 13,5 m².</p>\n<h4>ROGI – ZIELONA I KAMERALNA CZĘŚĆ ŁODZI</h4><p>Dużym atutem nieruchomości jest lokalizacja. Rogi to jedna z najbardziej cenionych, zielonych części Łodzi – spokojna, kameralna i otoczona terenami sprzyjającymi rekreacji. Bliskość Lasu Łagiewnickiego pozwala korzystać z terenów spacerowych i rowerowych na co dzień, a jednocześnie lokalizacja zapewnia wygodny dostęp do pozostałych części Łodzi. Zamknięte osiedle Wczasowa Łagiewniki Park dodatkowo zapewnia kameralny charakter i większą prywatność.</p>\n<h4>NAJWAŻNIEJSZE INFORMACJE</h4><ul><li>powierzchnia domu: 98,2 m²</li><li>powierzchnia działki: 223 m²</li><li>4 pokoje, w tym 3 sypialnie</li><li>2 łazienki</li><li>rok budowy: 2018</li><li>ogrzewanie podłogowe w całym domu</li><li>instalacja gazowa</li><li>wysoki standard wykończenia</li><li>meble wykonane na wymiar</li><li>dom w pełni urządzony i gotowy do zamieszkania</li><li>prywatny ogród z wyjściem z salonu</li><li>2 miejsca postojowe + zabudowana wiata 13,5 m²</li><li>zamknięte osiedle</li><li>sąsiedztwo Lasu Łagiewnickiego</li></ul><p><strong>Cena: 1 390 000 zł</strong></p><h4>ZAPRASZAM NA PREZENTACJĘ</h4><p>Zdjęcia i opis to dopiero początek – warto zobaczyć tę nieruchomość na żywo, poznać jej przestrzeń i poczuć atmosferę tego miejsca. Chętnie odpowiem na pytania, przekażę dodatkowe informacje i umówię prezentację w dogodnym terminie.</p><p>Marzena Krasińska<br>NOOMA Estates<br><a href=\"tel:+48502084237\">tel. 502 084 237</a></p>"},
+  {"cat": "mieszkania", "sold": false, "loc": "Łódź · Julianów", "title": "Apartament na Julianowie", "area": "127,29 m²", "rooms": "4 pokoje", "price": "1 590 000 zł", "extra": "Stan deweloperski", "img": "assets/img/oferta-apartament-julianow-01.jpg", "video": "assets/video/apartament-julianow.mp4", "descriptionHTML": "<p>Nie każdy, kto marzy o przestrzeni domu, chce jednocześnie zajmować się utrzymaniem całego budynku i ogrodu.</p>\n<p>Na sprzedaż wyjątkowy, dwupoziomowy apartament o powierzchni 127,29 m², położony w zielonej części północnej Łodzi, w sąsiedztwie Lasu Łagiewnickiego i Parku Julianowskiego.</p>\n<p>To propozycja dla osób, które cenią przestrzeń, prywatność i kontakt z naturą, ale nie chcą rezygnować z wygody mieszkania w mieście.</p>\n<h4>Przestrzeń, którą można urządzić po swojemu</h4><p>Apartament zajmuje dwa poziomy i oferuje przemyślany układ pomieszczeń, pozwalający naturalnie oddzielić część dzienną od prywatnej.</p>\n<h4>PIERWSZY POZIOM</h4><ul><li>salon z jadalnią i aneksem kuchennym 41,60 m²</li><li>pokój 13,41 m²</li><li>łazienka 6 m²</li><li>spiżarnia 1,54 m²</li><li>komunikacja 17,32 m²</li><li>loggia 19,05 m²</li><li>balkon 8,73 m²</li></ul>\n<h4>DRUGI POZIOM</h4><ul><li>dwa pokoje 14,52 m² i 13,37 m²</li><li>łazienka 7,78 m²</li><li>pomieszczenie pomocnicze 0,87 m²</li><li>komunikacja 10,88 m²</li><li>przestronny taras 66,76 m²</li></ul><p>Duże przeszklenia zapewniają naturalne światło, a stan deweloperski pozwala zaprojektować wnętrze zgodnie z własnym stylem życia.</p>\n<h4>Taras, który zmienia sposób korzystania z mieszkania</h4><p>Jednym z największych atutów nieruchomości jest ponad 94 m² przestrzeni zewnętrznej, na którą składają się taras, loggia i balkon.</p><p>Sam taras o powierzchni 66,76 m² daje wiele możliwości aranżacyjnych – od wygodnej strefy wypoczynkowej, przez miejsce na rodzinne posiłki, aż po zieloną przestrzeń do relaksu. To komfort, który trudno znaleźć w tradycyjnym mieszkaniu.</p>\n<h4>Kameralność zamiast dużego osiedla</h4><p>Inwestycja obejmuje zaledwie cztery lokale mieszkalne, rozmieszczone w dwóch budynkach. Niewielka liczba mieszkań, zamknięty teren i monitoring części wspólnych tworzą spokojne, prywatne otoczenie.</p><p>Do apartamentu przypisany jest garaż dwustanowiskowy o powierzchni 41,69 m², do wyłącznego korzystania, uwzględniony w cenie nieruchomości.</p>\n<h4>NOWOCZESNE ROZWIĄZANIA TECHNICZNE</h4><ul><li>indywidualna pompa ciepła typu split</li><li>ogrzewanie podłogowe</li><li>wentylacja mechaniczna nawiewno-wywiewna z rekuperacją</li><li>dodatkowe grzejniki elektryczne w łazienkach</li><li>instalacja wideodomofonowa</li><li>monitoring zewnętrznych części wspólnych</li><li>instalacje elektryczne i teletechniczne</li><li>nowy budynek oddany do użytkowania w 2025 roku</li></ul>\n<h4>Julianów blisko natury, blisko miasta</h4><p>Położenie w sąsiedztwie Lasu Łagiewnickiego i Parku Julianowskiego pozwala korzystać z zielonych terenów spacerowych i rekreacyjnych na co dzień.</p><p>To miejsce dla osób, które po pracy chcą odpocząć od miejskiego zgiełku, a jednocześnie zachować dostęp do infrastruktury Łodzi.</p>\n<h4>NAJWAŻNIEJSZE INFORMACJE</h4><ul><li>Powierzchnia: 127,29 m²</li><li>Liczba pokoi: 4</li><li>Liczba poziomów: 2</li><li>Taras: 66,76 m²</li><li>Loggia: 19,05 m²</li><li>Balkon: 8,73 m²</li><li>Garaż: 2 stanowiska, 41,69 m²</li><li>Stan: deweloperski</li><li>Rok oddania do użytkowania: 2025</li></ul><p><strong>Cena: 1 590 000 zł</strong></p><p><strong>Przestrzeń domu. Wygoda apartamentu. Bliskość natury.</strong></p><p>Zapraszam do kontaktu i umówienia indywidualnej prezentacji. Warto zobaczyć tę nieruchomość na żywo, aby w pełni docenić jej przestrzeń, proporcje pomieszczeń i możliwości aranżacyjne.</p><p>NOOMA Estates<br><a href=\"tel:+48502084237\">Tel. 502084237</a></p>", "gallery": ["assets/img/oferta-apartament-julianow-02.jpg", "assets/img/oferta-apartament-julianow-03.jpg", "assets/img/oferta-apartament-julianow-04.jpg", "assets/img/oferta-apartament-julianow-05.jpg"], "galleryLabels": ["Wizualizacja przykładowej aranżacji", "Salon – stan deweloperski", "Strefa dzienna – stan deweloperski", "Taras", "Garaż dwustanowiskowy"]},
+  {"cat": "lokale", "sold": false, "loc": "Łódź · Górna", "title": "Lokal na gabinet lub biuro", "area": "32 m²", "rooms": "2 pomieszczenia", "price": "285 000 zł", "extra": "Miejsca parkingowe", "img": "assets/img/oferta-lokal-gorna-01.jpg", "gallery": ["assets/img/oferta-lokal-gorna-02.jpg", "assets/img/oferta-lokal-gorna-03.jpg", "assets/img/oferta-lokal-gorna-04.jpg", "assets/img/oferta-lokal-gorna-05.jpg", "assets/img/oferta-lokal-gorna-06.jpg", "assets/img/oferta-lokal-gorna-07.jpg", "assets/img/oferta-lokal-gorna-08.jpg", "assets/img/oferta-lokal-gorna-09.jpg", "assets/img/oferta-lokal-gorna-10.jpg", "assets/img/oferta-lokal-gorna-11.jpg"], "galleryLabels": ["Wizualizacja przykładowej aranżacji gabinetu", "Aktualny stan lokalu – gabinet", "Wizualizacja przykładowej aranżacji drugiego gabinetu", "Aktualny stan lokalu – drugi gabinet", "Wizualizacja przykładowej aranżacji poczekalni", "Aktualny stan lokalu – strefa wejściowa", "Wizualizacja przykładowej aranżacji łazienki", "Aktualny stan łazienki", "Aktualny stan lokalu – wnętrze", "Zielone otoczenie osiedla", "Budynek i wejście do lokalu"], "descriptionHTML": "<h4>32 m² FUNKCJONALNEJ PRZESTRZENI NA WŁASNY GABINET, BIURO LUB DZIAŁALNOŚĆ USŁUGOWĄ.</h4>\n<p>Na sprzedaż lokal użytkowy położony na spokojnym, zielonym osiedlu w pobliżu Centrum Zdrowia Matki Polki.</p>\n<p>Nieruchomość przeszła remont zakończony w sierpniu 2026 roku. Neutralne wykończenie wnętrz pozwala na aranżację zgodnie z potrzebami przyszłego właściciela.</p>\n<h4>FUNKCJONALNY UKŁAD</h4><ul><li>Dwa pomieszczenia z możliwością urządzenia niezależnych gabinetów.</li><li>Strefa wejściowa, którą można wykorzystać jako poczekalnię.</li><li>Łazienka z prysznicem.</li><li>Niezależne wejście z zewnątrz, po schodach.</li></ul>\n<h4>ATUTY NIERUCHOMOŚCI</h4><ul><li>Lokal po remoncie – sierpień 2026 r.</li><li>Nowe okna i rolety antywłamaniowe.</li><li>Możliwość umieszczenia szyldu przy wejściu.</li><li>Ogólnodostępne miejsca parkingowe w pobliżu.</li><li>Spokojne, zielone otoczenie.</li><li>Lokalizacja w rejonie Centrum Zdrowia Matki Polki.</li><li>Nowa inwestycja mieszkaniowa obejmująca 37 mieszkań w sąsiedztwie.</li></ul>\n<h4>MOŻLIWOŚCI WYKORZYSTANIA</h4><p>Lokal może sprawdzić się jako gabinet kosmetologiczny, psychologiczny, dietetyczny, logopedyczny, studio masażu, niewielkie biuro lub punkt usługowy.</p><p>To również propozycja dla inwestora poszukującego nieruchomości z potencjałem wynajmu.</p><p>Możliwość prowadzenia wybranej działalności wymaga weryfikacji odpowiednich wymogów technicznych i formalnych.</p>\n<h4>NAJWAŻNIEJSZE INFORMACJE</h4><ul><li>Powierzchnia: 32 m²</li><li>Poziom: -1</li><li>Stan: po remoncie</li><li>Forma prawna: spółdzielcze własnościowe prawo do lokalu użytkowego</li></ul>\n<p><strong>Cena: 285 000 zł</strong></p><p>Szukasz miejsca na własną działalność? Zapraszam na prezentację.</p><p>Marzena Krasińska<br>NOOMA Estates<br>tel. <a href=\"tel:+48502084237\">502 084 237</a></p>"},
+  {"cat": "inwestycje", "sold": false, "loc": "Łódź · Łagiewnicka", "title": "Działka budowlana, Łódź Łagiewnicka", "area": "4 765 m²", "rooms": "500 zł/m²", "price": "2 382 500 zł", "extra": "Projekt 8 budynków", "img": "assets/img/oferta-dzialka-lagiewnicka-01.jpg", "descriptionHTML": "<p><strong>Wyjątkowa propozycja dla inwestorów i deweloperów poszukujących gruntu pod kameralną inwestycję mieszkaniową w zielonej części Łodzi.</strong></p>\n<p>NOOMA Estates prezentuje nieruchomość gruntową o łącznej powierzchni 4 765 m², położoną przy ul. Łagiewnickiej w Łodzi, w sąsiedztwie Lasu Łagiewnickiego.</p>\n<p>Największym atutem nieruchomości jest przygotowana dokumentacja projektowa oraz wydana decyzja o pozwoleniu na budowę obejmująca realizację ośmiu budynków.</p>\n<h4>PROJEKT INWESTYCYJNY</h4><p>Zgodnie z wydaną decyzją zatwierdzono projekt zagospodarowania terenu oraz projekt architektoniczno-budowlany, obejmujący:</p><ul><li>1 budynek mieszkalno-usługowy,</li><li>1 budynek mieszkalny jednorodzinny dwulokalowy,</li><li>6 budynków mieszkalnych jednorodzinnych.</li></ul><p><strong>Łącznie 8 budynków objętych projektem.</strong></p>\n<h4>NAJWAŻNIEJSZE INFORMACJE O NIERUCHOMOŚCI</h4><ul><li>Lokalizacja: Łódź, ul. Łagiewnicka</li><li>Łączna powierzchnia: 4 765 m²</li><li>Bezpośrednie położenie przy ul. Łagiewnickiej</li><li>Lokalizacja blisko natury, w granicach miasta</li></ul>\n<p>Nieruchomość znajduje się w północnej części Łodzi, w rejonie Lasu Łagiewnickiego. Lokalizacja łączy bliskość terenów zielonych z dostępem do infrastruktury miejskiej, co może stanowić istotny atut przy realizacji kameralnej inwestycji mieszkaniowej.</p><p>Istnieje możliwość rozważenia zakupu dodatkowej, sąsiedniej nieruchomości o powierzchni około 1 740 m², co pozwoliłoby powiększyć łączny areał do 6 505 m². Zakup dodatkowego gruntu wymaga odrębnych ustaleń z jego właścicielem.</p>\n<h4>Dlaczego warto zainteresować się tą ofertą?</h4><ul><li>Atrakcyjna lokalizacja w sąsiedztwie terenów zielonych.</li><li>Duża powierzchnia gruntu w granicach Łodzi.</li><li>Opracowana dokumentacja projektowa.</li><li>Wydana decyzja o pozwoleniu na budowę ośmiu budynków.</li><li>Możliwość analizy inwestycji na podstawie konkretnego projektu, a nie wyłącznie ogólnych parametrów MPZP.</li><li>Potencjalna możliwość powiększenia terenu inwestycji.</li></ul><p><strong>Cena: 2 382 500 zł | 500 zł/m²</strong></p><p>Zapraszam do kontaktu.</p><p>Chętnie przedstawię szczegółowe informacje dotyczące nieruchomości, dostępnej dokumentacji oraz możliwości realizacji inwestycji.</p><p>Marzena Krasińska<br>NOOMA Estates<br>tel. <a href=\"tel:+48502084237\">502 084 237</a></p>"},
+  {"cat": "inwestycje", "sold": false, "loc": "Łódź · okolice Lasu Łagiewnickiego", "title": "Duży teren przy Lesie Łagiewnickim | 6 086 m²", "area": "6 086 m²", "rooms": "500 zł/m²", "price": "3 043 000 zł", "img": "assets/img/oferta-teren-las-lagiewnicki-01.jpg", "descriptionHTML": "<h3>Grunt z potencjałem w zielonej części Łodzi</h3><p>Wyjątkowa przestrzeń w otoczeniu natury, w jednej z najbardziej zielonych części Łodzi.</p><p>NOOMA Estates prezentuje nieruchomość gruntową o powierzchni 6 086 m², położoną w sąsiedztwie Lasu Łagiewnickiego i kameralnej zabudowy jednorodzinnej.</p><p>Duża powierzchnia oraz atrakcyjne otoczenie czynią tę ofertę interesującą zarówno dla osób planujących budowę własnego domu, jak i inwestorów poszukujących gruntu pod zabudowę mieszkaniową.</p><h3>ATUTY NIERUCHOMOŚCI</h3><ul><li>Powierzchnia 6 086 m².</li><li>Bliskość Lasu Łagiewnickiego.</li><li>Spokojne, zielone otoczenie.</li><li>Sąsiedztwo zabudowy jednorodzinnej.</li><li>Dostępna dokumentacja dotycząca planowanej zabudowy oraz wodociągu.</li><li>Przyłącze energetyczne w trakcie procedowania.</li><li>Możliwość rozważenia różnych wariantów zakupu.</li></ul><p><strong>Cena: 3 043 000 zł</strong></p><p>Szczegółowe informacje dotyczące lokalizacji, dokumentacji oraz możliwości zagospodarowania terenu udostępniamy indywidualnie zainteresowanym.</p><p>Zapraszam do kontaktu.</p><p><strong>NOOMA Estates</strong><br>tel. <a href=\"tel:+48502084237\">502 084 237</a></p>"},
+  {cat:"mieszkania",sold:true,loc:"Łódź · Julianów",title:"Funkcjonalne mieszkanie w spokojnej okolicy",area:"45,21 m²",rooms:"2 pokoje",price:"Sprzedane",img:"assets/img/oferta-mieszkanie-julianow.jpg"},
+  {cat:"mieszkania",sold:true,loc:"Aleksandrów Łódzki",title:"Jasne mieszkanie z balkonem",area:"58 m²",rooms:"2 pokoje",price:"Sprzedane",img:"assets/img/realizacja-mieszkanie-aleksandrow.jpg"},
+  {cat:"mieszkania",sold:true,loc:"Łódź · Retkinia",title:"Funkcjonalne mieszkanie rodzinne",area:"63 m²",rooms:"3 pokoje",price:"Sprzedane",img:"assets/img/realizacja-mieszkanie-retkinia.jpg"},
+  {cat:"domy",sold:true,loc:"Łódź · Bałuty",title:"Dom z ogrodem w spokojnej okolicy",area:"168 m²",rooms:"5 pokoi",price:"Sprzedane",img:"assets/img/realizacja-dom-baluty.jpg"},
+  {cat:"domy",sold:true,loc:"Konstantynów Łódzki",title:"Nowoczesny dom jednorodzinny",area:"142 m²",rooms:"4 pokoje",price:"Sprzedane",img:"assets/img/realizacja-dom-konstantynow.jpg"},
+  {cat:"lokale",sold:false,loc:"Łódź · Marysin",title:"Lokal usługowy z witryną",area:"76 m²",rooms:"witryna",price:"685 000 zł",img:"assets/img/realizacja-lokal-centrum.jpg"},
+  {cat:"lokale",sold:true,loc:"Łódź · Centrum",title:"Przestrzeń biurowa",area:"122 m²",rooms:"open space",price:"Sprzedane",img:"assets/img/realizacja-biuro-centrum.jpg"},
+  {cat:"inwestycje",sold:true,loc:"Łódź · Widzew",title:"Działka pod zabudowę wielorodzinną",area:"2 100 m²",rooms:"MPZP",price:"Sprzedane",img:"assets/img/realizacja-dzialka-widzew.jpg"}
+];
+
+const quotes=[
+  {q:"Najbardziej zaskoczył mnie spokój całego procesu.",p:"Od pierwszego spotkania wiedziałam, co będzie działo się na każdym etapie. Wszystkie formalności były jasno wyjaśnione, a ja czułam, że mogę skupić się na swoich sprawach.",n:"Natalia",c:"Sprzedaż domu · Łódź"},
+  {q:"Ktoś naprawdę czuwał nad każdym szczegółem.",p:"Każda decyzja była przemyślana, a każdy etap sprzedaży dobrze zaplanowany. To dało mi ogromne poczucie bezpieczeństwa.",n:"Paweł",c:"Sprzedaż mieszkania · Łódź"},
+  {q:"Moje mieszkanie wyglądało lepiej, niż pamiętałem.",p:"Profesjonalne przygotowanie i zdjęcia sprawiły, że oferta wyróżniała się od pierwszego dnia.",n:"Artur",c:"Sprzedaż mieszkania · Aleksandrów Łódzki"},
+  {q:"Zrozumiałam, ile dzieje się przed publikacją ogłoszenia.",p:"Przygotowanie, plan działania i sposób prezentacji miały ogromny wpływ na zainteresowanie ofertą.",n:"Agata",c:"Sprzedaż domu · Konstantynów Łódzki"},
+  {q:"Czułem, że ktoś walczy o najlepszy rezultat.",p:"Negocjacje były prowadzone spokojnie, rzeczowo i z myślą o moim interesie – a nie tylko o zamknięcie transakcji.",n:"Paweł",c:"Sprzedaż lokalu usługowego · Łódź"}
+];
+
+const articles=[
+  {cat:"Pierwsze wrażenie",t:"Dlaczego pierwsze wrażenie zaczyna się przed zdjęciami?",img:"assets/img/artykul-1-pierwsze-wrazenie.jpg",feat:true,slug:"dlaczego-pierwsze-wrazenie-zaczyna-sie-przed-zdjeciami",ex:"Fotografie są pierwszym elementem, z którym styka się kupujący. Ale to, co pokazują, powstaje znacznie wcześniej – zanim fotograf naciśnie spust migawki."},
+  {cat:"Proces",t:"Co dzieje się przed publikacją ogłoszenia?",img:"assets/img/artykul-2-przed-publikacja.jpg",slug:"co-zrobic-przed-publikacja-ogloszenia"},
+  {cat:"Wycena",t:"Czy cena jest najważniejsza?",img:"assets/img/artykul-3-cena.jpg",slug:"czy-cena-jest-najwazniejsza"},
+  {cat:"Strategia",t:"Dlaczego strategia jest ważniejsza od pośpiechu?",img:"assets/img/artykul-4-strategia.jpg",slug:"dlaczego-strategia-jest-wazniejsza-od-pospiechu"},
+  {cat:"Wartość",t:"Co naprawdę sprzedaje nieruchomość?",img:"assets/img/artykul-5-co-sprzedaje.jpg",slug:"co-naprawde-sprzedaje-nieruchomosc"}
+];
+
+const articleContent={
+"dlaczego-pierwsze-wrazenie-zaczyna-sie-przed-zdjeciami":{
+  metaTitle:"Dlaczego pierwsze wrażenie przy sprzedaży nieruchomości zaczyna się przed zdjęciami? | NOOMA Estates",
+  metaDesc:"Dowiedz się, dlaczego pierwsze wrażenie przy sprzedaży nieruchomości powstaje jeszcze przed wykonaniem zdjęć. Poznaj etapy przygotowania, które wpływają na odbiór oferty przez kupujących.",
+  body:`<p class="lead">Wiele osób uważa, że pierwsze wrażenie powstaje w chwili, gdy potencjalny kupujący otwiera ogłoszenie i ogląda zdjęcia. To naturalne. W końcu fotografie są pierwszym elementem, z którym styka się osoba poszukująca nowego miejsca do życia.</p>
+<p>Jednak pierwsze wrażenie nie zaczyna się w momencie wykonania zdjęć. Powstaje znacznie wcześniej – wtedy, gdy właściciel podejmuje decyzję o sprzedaży, a nieruchomość zaczyna być przygotowywana do wejścia na rynek.</p>
+<p>To właśnie na tym etapie zapadają decyzje, które później wpływają na sposób odbioru całej oferty.</p>
+<h2>1. Zdjęcia pokazują efekt wcześniejszych decyzji</h2>
+<p>Profesjonalna fotografia jest niezwykle ważnym elementem sprzedaży. Potrafi wydobyć światło, przestrzeń i charakter wnętrza. Nie zastąpi jednak dobrego przygotowania.</p>
+<p>Jeżeli mieszkanie jest przeładowane przedmiotami, chaotyczne lub nie pokazuje swoich najmocniejszych stron, nawet najlepszy fotograf nie stworzy przekonującej prezentacji.</p>
+<p>Zdjęcia nie budują potencjału nieruchomości. One go pokazują.</p>
+<h2>2. Przygotowanie nieruchomości to początek dobrej prezentacji</h2>
+<p>Przygotowanie nieruchomości do sprzedaży nie oznacza kosztownego remontu ani całkowitej zmiany jej charakteru. Najczęściej polega na uporządkowaniu przestrzeni, poprawie estetyki wnętrz, wyeksponowaniu naturalnych atutów oraz usunięciu elementów, które odwracają uwagę od samej nieruchomości.</p>
+<p>To właśnie dzięki takim działaniom kupujący mogą skupić się na przestrzeni, a nie na rzeczach, które chwilowo się w niej znajdują. Łatwiej wyobrażają sobie własne życie w tym miejscu. A to często pierwszy krok do podjęcia decyzji o obejrzeniu nieruchomości.</p>
+<h2>3. Pierwsze wrażenie tworzy całość</h2>
+<p>Kupujący nie oceniają wyłącznie zdjęć. Odbierają całą historię, którą opowiada oferta.</p>
+<p>Znaczenie ma kolejność fotografii, sposób kadrowania, opis nieruchomości, komplet informacji, estetyka materiałów, a nawet to, czy cała prezentacja jest spójna i uporządkowana. Każdy z tych elementów wpływa na to, czy oferta wzbudzi zaufanie i zainteresowanie.</p>
+<p>Pierwsze wrażenie nie jest więc jednym obrazem. Jest sumą wielu dobrze przemyślanych decyzji.</p>
+<h2>4. Kilka sekund, które decydują o kolejnym kroku</h2>
+<p>Osoby poszukujące nieruchomości każdego dnia przeglądają dziesiątki ofert. Nie analizują ich wszystkich z taką samą uwagą.</p>
+<p>Najpierw zatrzymują się przy tych, które od pierwszych sekund wydają się uporządkowane, wiarygodne i atrakcyjne. Dopiero później czytają opis, sprawdzają szczegóły i decydują, czy chcą umówić się na prezentację.</p>
+<p>Dlatego pierwsze wrażenie nie kończy się na zdjęciach. To ono prowadzi kupującego do kolejnych etapów procesu.</p>
+<h2>5. Profesjonalna prezentacja nie polega na upiększaniu</h2>
+<p>Czasami można spotkać się z opinią, że profesjonalna prezentacja ma sprawić, aby nieruchomość wyglądała lepiej, niż jest w rzeczywistości. To błędne przekonanie. Jej celem nie jest tworzenie iluzji.</p>
+<p>Profesjonalna prezentacja polega na wydobyciu rzeczywistego potencjału nieruchomości i pokazaniu go w sposób estetyczny, uczciwy i zrozumiały dla kupujących. To różnica między kreowaniem a świadomym przedstawieniem wartości.</p>
+<h2>6. Dobra prezentacja jest częścią strategii</h2>
+<p>Zdjęcia są bardzo ważnym elementem sprzedaży, ale pozostają tylko jednym z etapów całego procesu. Najlepsze rezultaty osiąga się wtedy, gdy poprzedza je analiza nieruchomości, przygotowanie wnętrz, opracowanie strategii sprzedaży oraz przemyślany plan komunikacji.</p>
+<p>Dzięki temu wszystkie elementy wzajemnie się uzupełniają i tworzą ofertę, która przyciąga uwagę właściwych kupujących.</p>`,
+  faq:[
+    ["Czy profesjonalne zdjęcia naprawdę wpływają na sprzedaż nieruchomości?","Tak. Profesjonalne fotografie zwiększają zainteresowanie ofertą, jednak ich skuteczność zależy od tego, jak wcześniej została przygotowana nieruchomość i cała prezentacja."],
+    ["Czy warto przygotować mieszkanie przed sesją zdjęciową?","Zdecydowanie tak. Uporządkowana przestrzeń pozwala lepiej pokazać potencjał nieruchomości i ułatwia kupującym wyobrażenie sobie życia w danym miejscu."],
+    ["Czy pierwsze wrażenie ma wpływ na cenę sprzedaży?","Pierwsze wrażenie nie zmienia wartości nieruchomości, ale wpływa na sposób jej postrzegania. To z kolei może mieć znaczenie dla zainteresowania ofertą i przebiegu negocjacji."]
+  ],
+  rel:["Co dzieje się przed publikacją ogłoszenia?","Jak przygotować nieruchomość do sprzedaży?","Dlaczego strategia jest ważniejsza od pośpiechu?","Co naprawdę sprzedaje nieruchomość?"],
+  persp:`<p>Pierwsze wrażenie nie powstaje w chwili wykonania zdjęć. Powstaje wtedy, gdy zaczynamy świadomie przygotowywać nieruchomość do sprzedaży i podejmować decyzje, które pozwolą wydobyć jej prawdziwy potencjał.</p>
+<p>Bo dobra prezentacja nie zaczyna się od aparatu. Zaczyna się od uważności, intencji i przekonania, że każda decyzja ma znaczenie.</p>`
+},
+"co-zrobic-przed-publikacja-ogloszenia":{
+  metaTitle:"Co zrobić przed publikacją ogłoszenia o sprzedaży nieruchomości? | NOOMA Estates",
+  metaDesc:"Dowiedz się, co warto zrobić przed publikacją ogłoszenia o sprzedaży nieruchomości. Poznaj etapy przygotowania oferty, które wpływają na zainteresowanie kupujących i przebieg całej transakcji.",
+  body:`<p class="lead">Większość osób uważa, że sprzedaż nieruchomości rozpoczyna się w chwili opublikowania ogłoszenia. To naturalne – właśnie wtedy oferta staje się widoczna dla potencjalnych kupujących.</p>
+<p>W rzeczywistości najważniejsza część procesu odbywa się wcześniej. To właśnie przed publikacją zapadają decyzje, które wpływają na liczbę zapytań, przebieg negocjacji, a często również na ostateczną cenę sprzedaży.</p>
+<p>Publikacja ogłoszenia nie jest początkiem sprzedaży. Jest efektem dobrze przygotowanego procesu.</p>
+<h2>1. Analiza nieruchomości</h2>
+<p>Każda nieruchomość ma inne atuty i wymaga innego sposobu prezentacji. Dlatego pierwszym krokiem powinno być poznanie jej mocnych stron oraz elementów, które mogą wymagać dodatkowego przygotowania.</p>
+<p>Dopiero wtedy można odpowiedzieć na pytania:</p>
+<ul>
+<li>Kto będzie najbardziej zainteresowany zakupem?</li>
+<li>Jakie argumenty będą dla tej osoby najważniejsze?</li>
+<li>Co wyróżnia nieruchomość na tle podobnych ofert?</li>
+</ul>
+<p>To etap, którego nie widać w ogłoszeniu, ale który ma ogromny wpływ na jego skuteczność.</p>
+<h2>2. Określenie strategii sprzedaży</h2>
+<p>Nie każda nieruchomość powinna być sprzedawana w ten sam sposób. Inaczej wygląda sprzedaż mieszkania dla rodziny z dziećmi, inaczej lokalu inwestycyjnego, a jeszcze inaczej domu na obrzeżach miasta.</p>
+<p>Strategia obejmuje między innymi:</p>
+<ul>
+<li>określenie grupy docelowej,</li>
+<li>wybór kanałów promocji,</li>
+<li>zaplanowanie komunikacji,</li>
+<li>przygotowanie harmonogramu działań,</li>
+<li>ustalenie sposobu prowadzenia prezentacji.</li>
+</ul>
+<p>Dzięki temu wszystkie działania są spójne i prowadzą do jasno określonego celu.</p>
+<h2>3. Weryfikacja dokumentów</h2>
+<p>Kompletna dokumentacja to jeden z elementów, który często pozostaje niezauważony przez kupujących, ale ma ogromne znaczenie dla bezpieczeństwa całej transakcji.</p>
+<p>Warto wcześniej sprawdzić między innymi:</p>
+<ul>
+<li>stan prawny nieruchomości,</li>
+<li>księgę wieczystą,</li>
+<li>podstawę własności,</li>
+<li>powierzchnię lokalu,</li>
+<li>dokumentację techniczną, jeśli jest potrzebna.</li>
+</ul>
+<p>Im wcześniej zostaną wyjaśnione ewentualne nieścisłości, tym sprawniej przebiega późniejsza sprzedaż.</p>
+<h2>4. Przygotowanie nieruchomości</h2>
+<p>Profesjonalne przygotowanie nieruchomości nie oznacza kosztownego remontu. Najczęściej polega na uporządkowaniu przestrzeni, usunięciu zbędnych przedmiotów, poprawie estetyki wnętrz i wyeksponowaniu największych atutów.</p>
+<p>Kupujący łatwiej wyobrażają sobie życie w miejscu, które jest jasne, uporządkowane i dobrze przygotowane do prezentacji.</p>
+<h2>5. Profesjonalna sesja zdjęciowa</h2>
+<p>Zdjęcia są jednym z najważniejszych elementów ogłoszenia. Jednak ich zadaniem nie jest upiększanie nieruchomości.</p>
+<p>Dobra fotografia pokazuje przestrzeń w sposób naturalny, podkreśla jej mocne strony i zachęca do obejrzenia nieruchomości na żywo. To właśnie dlatego sesję zdjęciową warto wykonać dopiero wtedy, gdy mieszkanie lub dom są odpowiednio przygotowane.</p>
+<h2>6. Przygotowanie opisu</h2>
+<p>Dobry opis nie jest listą parametrów technicznych. Kupujący i tak widzi liczbę pokoi, metraż czy piętro.</p>
+<p>Znacznie ważniejsze jest pokazanie charakteru nieruchomości, jej funkcjonalności oraz tego, dla kogo będzie najlepszym wyborem. Opis powinien uzupełniać zdjęcia, a nie powtarzać informacje dostępne w tabeli ogłoszenia.</p>
+<h2>7. Dopiero teraz przychodzi czas na publikację</h2>
+<p>Publikacja ogłoszenia jest ważnym momentem, ale nie najważniejszym. Jeżeli wcześniejsze etapy zostały dobrze przygotowane, oferta od początku budzi większe zainteresowanie i przyciąga osoby realnie zainteresowane zakupem.</p>
+<p>To zwiększa szanse na sprawniejszą sprzedaż i spokojniejsze negocjacje.</p>`,
+  faq:[
+    ["Od czego zacząć sprzedaż nieruchomości?","Najlepiej od analizy nieruchomości, określenia strategii sprzedaży oraz sprawdzenia dokumentacji. Dopiero później warto przygotować ofertę i opublikować ogłoszenie."],
+    ["Czy warto przygotować mieszkanie przed sesją zdjęciową?","Tak. Uporządkowana i dobrze przygotowana przestrzeń pozwala lepiej pokazać potencjał nieruchomości, co przekłada się na większe zainteresowanie ofertą."],
+    ["Czy publikacja ogłoszenia rozpoczyna sprzedaż?","Formalnie tak, ale z punktu widzenia skuteczności sprzedaży najważniejsze decyzje zapadają wcześniej. To etap przygotowań w dużej mierze decyduje o tym, jak oferta zostanie odebrana przez potencjalnych kupujących."]
+  ],
+  rel:["Jak przygotować nieruchomość do sprzedaży?","Dlaczego pierwsze wrażenie zaczyna się przed zdjęciami?","5 błędów, które utrudniają sprzedaż nieruchomości."],
+  persp:`<p>Publikacja ogłoszenia nie jest początkiem sprzedaży. Jest momentem, w którym wszystkie wcześniejsze decyzje stają się widoczne.</p>
+<p>Dlatego wierzymy, że dobra sprzedaż nie zaczyna się od kliknięcia przycisku „Opublikuj", lecz od procesu, w którym każda decyzja ma swoje uzasadnienie. To właśnie wtedy powstaje strategia, która pozwala wydobyć potencjał nieruchomości i przeprowadzić właściciela przez sprzedaż w sposób świadomy i uporządkowany.</p>`
+},
+"czy-cena-jest-najwazniejsza":{
+  metaTitle:"Czy cena jest najważniejsza przy sprzedaży nieruchomości? | NOOMA Estates",
+  metaDesc:"Czy obniżenie ceny zawsze przyspiesza sprzedaż nieruchomości? Dowiedz się, jakie czynniki wpływają na zainteresowanie kupujących i dlaczego cena jest tylko jednym z elementów skutecznej strategii sprzedaży.",
+  body:`<p class="lead">Większość właścicieli nieruchomości uważa, że o powodzeniu sprzedaży decyduje przede wszystkim cena. Kiedy telefon milknie, pierwszą myślą często jest obniżka. To zrozumiała reakcja.</p>
+<p>W praktyce jednak cena jest tylko jednym z elementów, które wpływają na decyzje kupujących. Nawet atrakcyjnie wyceniona nieruchomość może nie wzbudzać zainteresowania, jeśli jej potencjał nie został odpowiednio pokazany.</p>
+<p>Dlatego zanim padnie pytanie: „Czy powinniśmy obniżyć cenę?", warto zadać inne: „Czy kupujący widzą wartość tej nieruchomości?"</p>
+<h2>1. Cena a wartość – to nie to samo</h2>
+<p>Cena jest kwotą, którą widzimy w ogłoszeniu. Wartość to sposób, w jaki tę cenę odbiera potencjalny kupujący.</p>
+<p>Dwie podobne nieruchomości mogą być wystawione za tę samą kwotę, a mimo to jedna wzbudzi duże zainteresowanie, a druga pozostanie niezauważona. Dlaczego? Ponieważ kupujący porównują nie tylko liczby, ale także jakość prezentacji, zdjęcia, opis, lokalizację, układ mieszkania i emocje, jakie wywołuje oferta.</p>
+<p>Cena zawsze jest interpretowana przez pryzmat wartości.</p>
+<h2>2. Zbyt wysoka cena nie jest jedynym problemem</h2>
+<p>Brak zainteresowania ofertą nie musi oznaczać, że nieruchomość została źle wyceniona. Przyczyn może być znacznie więcej:</p>
+<ul>
+<li>nieczytelne lub przypadkowe zdjęcia,</li>
+<li>nieprzemyślany opis,</li>
+<li>brak informacji istotnych dla kupujących,</li>
+<li>niewłaściwie określona grupa docelowa,</li>
+<li>słaba ekspozycja oferty,</li>
+<li>publikacja bez wcześniejszego przygotowania nieruchomości.</li>
+</ul>
+<p>Obniżenie ceny bez analizy tych elementów często nie rozwiązuje problemu.</p>
+<h2>3. Dlaczego pierwsze tygodnie sprzedaży są tak ważne?</h2>
+<p>Nowa oferta przyciąga największą uwagę właśnie na początku. Jeżeli od pierwszych dni nie wzbudza zainteresowania, właściciele często decydują się na kolejne obniżki.</p>
+<p>Tymczasem kupujący zaczynają zastanawiać się, dlaczego nieruchomość tak długo pozostaje na rynku. W efekcie spada nie tylko cena, ale również postrzegana wartość oferty.</p>
+<p>Dlatego tak istotne jest odpowiednie przygotowanie nieruchomości jeszcze przed publikacją ogłoszenia.</p>
+<h2>4. Kiedy cena rzeczywiście wymaga zmiany?</h2>
+<p>Oczywiście zdarzają się sytuacje, w których cena jest zbyt wysoka względem aktualnej sytuacji rynkowej. Warto jednak opierać decyzję na analizie rynku, a nie wyłącznie na braku telefonów.</p>
+<p>Dobrze przygotowana wycena uwzględnia między innymi:</p>
+<ul>
+<li>lokalizację,</li>
+<li>standard wykończenia,</li>
+<li>stan techniczny,</li>
+<li>powierzchnię i funkcjonalność,</li>
+<li>aktualną podaż podobnych nieruchomości,</li>
+<li>tempo zmian na rynku.</li>
+</ul>
+<p>Cena powinna wynikać z danych, a nie z oczekiwań sprzedającego.</p>
+<h2>5. Skuteczna sprzedaż to połączenie wielu elementów</h2>
+<p>Cena ma ogromne znaczenie, ale nie działa samodzielnie. Na decyzję kupującego wpływa cały proces:</p>
+<ul>
+<li>właściwa strategia sprzedaży,</li>
+<li>profesjonalna prezentacja nieruchomości,</li>
+<li>przemyślana komunikacja,</li>
+<li>kompletna dokumentacja,</li>
+<li>odpowiedni moment publikacji,</li>
+<li>dobrze przygotowane negocjacje.</li>
+</ul>
+<p>Dopiero połączenie tych elementów pozwala w pełni wykorzystać potencjał nieruchomości.</p>`,
+  faq:[
+    ["Czy obniżenie ceny zawsze przyspiesza sprzedaż?","Nie. Jeżeli problemem jest sposób prezentacji nieruchomości lub brak odpowiedniej strategii, sama obniżka ceny może nie przynieść oczekiwanego efektu."],
+    ["Jak ustalić cenę nieruchomości?","Najlepiej oprzeć ją na analizie rynku, porównaniu podobnych ofert oraz rzeczywistych cen transakcyjnych, uwzględniając indywidualne cechy nieruchomości."],
+    ["Czy warto wystawić nieruchomość drożej, żeby mieć miejsce na negocjacje?","Niewielki margines negocjacyjny jest naturalny, jednak znaczące zawyżenie ceny może ograniczyć liczbę zapytań już na początku sprzedaży."]
+  ],
+  rel:["Co dzieje się przed publikacją ogłoszenia?","Jak przygotować nieruchomość do sprzedaży?","Dlaczego pierwsze wrażenie zaczyna się przed zdjęciami?"],
+  persp:`<p>Cena ma znaczenie. Ale zanim kupujący oceni, czy jest odpowiednia, najpierw ocenia samą nieruchomość i sposób, w jaki została przedstawiona.</p>
+<p>Dlatego wierzymy, że skuteczna sprzedaż nie polega na obniżaniu ceny przy pierwszym braku zainteresowania. Polega na budowaniu wartości, dzięki której cena staje się zrozumiała i uzasadniona.</p>`
+},
+"dlaczego-strategia-jest-wazniejsza-od-pospiechu":{
+  metaTitle:"Dlaczego strategia sprzedaży nieruchomości jest ważniejsza niż pośpiech? | NOOMA Estates",
+  metaDesc:"Czy warto jak najszybciej opublikować ogłoszenie? Dowiedz się, dlaczego dobrze zaplanowana strategia sprzedaży nieruchomości często przynosi lepsze rezultaty niż działanie pod presją czasu.",
+  body:`<p class="lead">Kiedy zapada decyzja o sprzedaży nieruchomości, naturalnie pojawia się chęć szybkiego działania. „Zróbmy zdjęcia." „Dodajmy ogłoszenie." „Nie traćmy czasu."</p>
+<p>To zrozumiałe. Sprzedaż często wiąże się z nowym etapem życia, zakupem kolejnej nieruchomości, zmianą pracy czy sytuacją rodzinną. Im szybciej oferta trafi na rynek, tym szybciej – wydaje się – uda się znaleźć kupującego.</p>
+<p>W praktyce jednak pośpiech bardzo rzadko jest sprzymierzeńcem skutecznej sprzedaży.</p>
+<h2>1. Szybko nie zawsze oznacza skutecznie</h2>
+<p>Pierwsze dni obecności oferty na rynku są wyjątkowe. To właśnie wtedy nieruchomość przyciąga największą uwagę osób aktywnie poszukujących nowego miejsca do życia lub inwestycji.</p>
+<p>Jeżeli oferta zostanie opublikowana bez odpowiedniego przygotowania, trudno później odzyskać siłę tego pierwszego wrażenia.</p>
+<p>Zdjęcia można wymienić. Opis można poprawić. Cenę można zmienić. Znacznie trudniej sprawić, by oferta ponownie była odbierana jak nowa.</p>
+<h2>2. Strategia zaczyna się od pytań</h2>
+<p>Dobra sprzedaż nie zaczyna się od publikacji ogłoszenia. Zaczyna się od zadania właściwych pytań.</p>
+<ul>
+<li>Kto będzie najbardziej zainteresowany tą nieruchomością?</li>
+<li>Co stanowi jej największą wartość?</li>
+<li>Jak najlepiej ją zaprezentować?</li>
+<li>Jakie dokumenty warto przygotować wcześniej?</li>
+<li>Czy cena odpowiada aktualnej sytuacji rynkowej?</li>
+<li>Jak poprowadzić negocjacje?</li>
+</ul>
+<p>Odpowiedzi na te pytania tworzą strategię. To ona porządkuje cały proces i sprawia, że kolejne działania nie są przypadkowe.</p>
+<h2>3. Pośpiech często prowadzi do kosztownych decyzji</h2>
+<p>Sprzedaż pod presją czasu może skutkować:</p>
+<ul>
+<li>zbyt wysoką lub zbyt niską ceną,</li>
+<li>publikacją nieprzygotowanej oferty,</li>
+<li>chaotyczną komunikacją,</li>
+<li>przypadkowymi zdjęciami,</li>
+<li>koniecznością częstych zmian ogłoszenia,</li>
+<li>przedwczesnymi obniżkami ceny.</li>
+</ul>
+<p>Każda z tych decyzji może ograniczyć zainteresowanie kupujących i wydłużyć cały proces sprzedaży. Paradoksalnie więc pośpiech często sprawia, że sprzedaż trwa dłużej.</p>
+<h2>4. Strategia daje większą swobodę</h2>
+<p>Dobrze zaplanowany proces nie oznacza działania wolniej. Oznacza działanie świadomie.</p>
+<p>Strategia pozwala przewidywać kolejne etapy sprzedaży, przygotować się do pytań kupujących i podejmować decyzje w oparciu o analizę, a nie emocje. To szczególnie ważne podczas negocjacji, kiedy łatwo ulec presji chwili.</p>
+<h2>5. Czas poświęcony na przygotowanie rzadko jest czasem straconym</h2>
+<p>Kilka dodatkowych dni przeznaczonych na analizę, przygotowanie nieruchomości, uporządkowanie dokumentów czy profesjonalną sesję zdjęciową może znacząco wpłynąć na odbiór całej oferty.</p>
+<p>Kupujący nie widzą czasu poświęconego na przygotowania. Widzą jego efekt. A pierwsze wrażenie bardzo często decyduje o tym, czy zdecydują się umówić na prezentację.</p>`,
+  faq:[
+    ["Czy warto jak najszybciej opublikować ogłoszenie?","Nie zawsze. W wielu przypadkach lepszym rozwiązaniem jest poświęcenie czasu na przygotowanie nieruchomości, opracowanie strategii sprzedaży i profesjonalną prezentację oferty."],
+    ["Ile trwa przygotowanie nieruchomości do sprzedaży?","To zależy od rodzaju nieruchomości i zakresu prac. Często wystarczy kilka dni, aby uporządkować przestrzeń, przygotować dokumenty i stworzyć spójną ofertę."],
+    ["Czy strategia sprzedaży naprawdę ma znaczenie?","Tak. Dobrze zaplanowany proces pomaga lepiej zaprezentować nieruchomość, dotrzeć do właściwych kupujących i prowadzić negocjacje w bardziej świadomy sposób."]
+  ],
+  rel:["Co dzieje się przed publikacją ogłoszenia?","Czy cena jest najważniejsza?","Jak przygotować nieruchomość do sprzedaży?"],
+  persp:`<p>Pośpiech daje poczucie działania. Strategia daje kierunek.</p>
+<p>Dlatego wierzymy, że skuteczna sprzedaż nie polega na tym, by jak najszybciej opublikować ogłoszenie. Polega na tym, by zrobić to we właściwym momencie – kiedy każda decyzja jest przemyślana, a nieruchomość jest gotowa, by pokazać swój prawdziwy potencjał.</p>`
+},
+"co-naprawde-sprzedaje-nieruchomosc":{
+  metaTitle:"Co naprawdę sprzedaje nieruchomość? Najważniejsze elementy skutecznej sprzedaży | NOOMA Estates",
+  metaDesc:"Czy o sprzedaży nieruchomości decyduje wyłącznie cena? Sprawdź, jakie elementy naprawdę wpływają na zainteresowanie kupujących i skuteczną sprzedaż.",
+  body:`<p class="lead">Wiele osób uważa, że o sprzedaży nieruchomości decyduje przede wszystkim cena. Inni są przekonani, że wystarczą dobre zdjęcia albo atrakcyjny opis. W rzeczywistości żaden z tych elementów nie działa samodzielnie.</p>
+<p>Skuteczna sprzedaż nie jest wynikiem jednego dobrego pomysłu. Jest efektem procesu, w którym każdy etap ma znaczenie i wpływa na kolejny.</p>
+<p>Dlatego warto spojrzeć na sprzedaż nieruchomości szerzej – nie jak na pojedyncze ogłoszenie, ale jako na dobrze zaplanowaną strategię.</p>
+<h2>1. Odpowiednio przygotowana nieruchomość</h2>
+<p>Każda nieruchomość ma swój potencjał. Nie zawsze wymaga remontu czy kosztownych zmian. Często wystarczy uporządkowanie przestrzeni, poprawa funkcjonalności wnętrza i wyeksponowanie jego najmocniejszych stron.</p>
+<p>Kupujący łatwiej dostrzegają wartość miejsca, które jest przygotowane do prezentacji.</p>
+<h2>2. Realistycznie ustalona cena</h2>
+<p>Cena ma ogromne znaczenie, ale sama w sobie nie sprzedaje nieruchomości. Powinna być wynikiem analizy rynku, a nie wyłącznie oczekiwań właściciela.</p>
+<p>Dobrze określona cena zwiększa szansę na zainteresowanie ofertą, jednak dopiero w połączeniu z odpowiednią prezentacją pozwala kupującym dostrzec jej uzasadnienie.</p>
+<h2>3. Profesjonalna prezentacja</h2>
+<p>Zdjęcia, opis i sposób przedstawienia oferty często decydują o tym, czy kupujący zdecyduje się umówić na prezentację.</p>
+<p>Profesjonalna prezentacja nie polega na upiększaniu rzeczywistości. Jej celem jest pokazanie nieruchomości w sposób rzetelny, estetyczny i zgodny z jej charakterem.</p>
+<h2>4. Dobrze zaplanowana strategia</h2>
+<p>Nie każda nieruchomość powinna być sprzedawana w ten sam sposób. Innego podejścia wymaga mieszkanie inwestycyjne, innego dom rodzinny, a jeszcze innego lokal użytkowy.</p>
+<p>Dlatego skuteczna sprzedaż zaczyna się od odpowiedzi na pytanie, kto będzie najbardziej zainteresowany daną nieruchomością i jak najlepiej do niego dotrzeć.</p>
+<h2>5. Zaufanie kupujących</h2>
+<p>Zakup nieruchomości jest jedną z najważniejszych decyzji finansowych w życiu. Kupujący zwracają uwagę nie tylko na samą nieruchomość, ale również na sposób prowadzenia całego procesu.</p>
+<p>Kompletna dokumentacja, przejrzysta komunikacja, rzetelne informacje i spokojne prowadzenie rozmów budują poczucie bezpieczeństwa, które często ma wpływ na ostateczną decyzję.</p>
+<h2>6. Umiejętność prowadzenia negocjacji</h2>
+<p>Negocjacje nie zaczynają się przy podpisywaniu umowy. Rozpoczynają się już w chwili publikacji oferty.</p>
+<p>Dobrze przygotowana nieruchomość, odpowiednia strategia i profesjonalna prezentacja wzmacniają pozycję sprzedającego podczas rozmów o cenie. Dzięki temu negocjacje stają się naturalnym etapem procesu, a nie próbą ratowania źle przygotowanej oferty.</p>
+<h2>7. Spójny proces</h2>
+<p>Największym błędem jest szukanie jednego elementu, który odpowiada za sukces sprzedaży. Cena. Zdjęcia. Opis. Reklama.</p>
+<p>Każdy z nich jest ważny. Dopiero ich połączenie tworzy proces, który pozwala wydobyć pełny potencjał nieruchomości i zwiększa szansę na znalezienie właściwego kupującego.</p>`,
+  faq:[
+    ["Co najbardziej wpływa na sprzedaż nieruchomości?","Na skuteczną sprzedaż wpływa wiele elementów jednocześnie: odpowiednie przygotowanie nieruchomości, realistyczna cena, profesjonalna prezentacja, przemyślana strategia, zaufanie kupujących oraz dobrze prowadzone negocjacje."],
+    ["Czy sama obniżka ceny wystarczy, aby sprzedać nieruchomość?","Nie zawsze. Jeśli oferta nie została odpowiednio przygotowana lub nie pokazuje potencjału nieruchomości, obniżenie ceny może nie przynieść oczekiwanych rezultatów."],
+    ["Czy profesjonalne zdjęcia naprawdę mają znaczenie?","Tak. Dobre zdjęcia pomagają zwrócić uwagę kupujących, jednak są skuteczne tylko wtedy, gdy stanowią element dobrze przygotowanej i spójnej oferty."]
+  ],
+  rel:["Czy cena jest najważniejsza?","Co dzieje się przed publikacją ogłoszenia?","Dlaczego strategia jest ważniejsza od pośpiechu?","Jak przygotować nieruchomość do sprzedaży?"],
+  persp:`<p>Nie wierzymy, że istnieje jeden element, który sprzedaje nieruchomość.</p>
+<p>Skuteczna sprzedaż jest wynikiem wielu świadomych decyzji podejmowanych na każdym etapie procesu. To właśnie ich połączenie pozwala wydobyć potencjał nieruchomości, zbudować zaufanie kupujących i stworzyć warunki do spokojnych, dobrze prowadzonych negocjacji.</p>
+<p>Bo dobra sprzedaż nie opiera się na przypadku. Opiera się na przemyślanym działaniu.</p>`
+}
+};
+
+/* ---------------- RENDER ---------------- */
+function cardHTML(p){
+  return `<div class="card reveal" onclick="openProp(${props.indexOf(p)})">
+    <div class="ph"><img src="${p.img}" alt="${p.title}" loading="lazy">${p.video?'<span style="position:absolute;bottom:12px;right:12px;background:var(--cream);padding:7px 12px;font-size:.75rem">▶ Zobacz film</span>':''}${p.secondImg?'<span style="position:absolute;bottom:12px;left:12px;background:var(--cream);padding:4px 9px;font-size:.65rem">Wizualizacja aranżacji</span>':''}<span class="tag ${p.sold?'sold':''}">${p.sold?'Sprzedane':'W ofercie'}</span></div>
+    <div class="card-body">
+      <span class="loc">${p.loc}</span><h3>${p.title}</h3>
+      <div class="meta"><span>◻ ${p.area}</span><span>⬚ ${p.rooms}</span>${p.extra?`<span>${p.extra}</span>`:''}</div>
+      <div class="price">${p.price}</div>
+    </div></div>`;
+}
+
+function render(){
+  // timeline
+  document.getElementById('tlSteps').innerHTML=timeline.map((s,i)=>`<div class="tl-step ${i===0?'act':''}" onclick="setTL(${i})"><div class="dot"></div><div class="lbl">${s.t}</div></div>`).join('');
+  setTL(0);
+  // home cards (first 3)
+  document.getElementById('homeCards').innerHTML=props.filter(p=>p.sold).slice(0,3).map(cardHTML).join('');
+  // quotes (carousel – all)
+  document.getElementById('quotes').innerHTML=quotes.map(q=>`<div class="quote"><div class="mark">“</div><p class="lead-q">${q.q}</p><p>${q.p}</p><div class="who"><b>${q.n}</b><span>${q.c}</span></div></div>`).join('');
+  initQuoteDrag();
+  // codex
+  document.getElementById('codex').innerHTML=codex.map(c=>`<div class="codex-item reveal"><div class="num">${c[0]}</div><h3>${c[1]}</h3><p>${c[2]}</p></div>`).join('');
+  // filters
+  const cats=[["all","Wszystkie"],["mieszkania","Mieszkania"],["domy","Domy"],["lokale","Lokale"],["inwestycje","Inwestycje"]];
+  document.getElementById('filters').innerHTML=cats.map((c,i)=>`<button class="filter ${i===0?'active':''}" data-f="${c[0]}" onclick="filterProps('${c[0]}')">${c[1]}</button>`).join('');
+  filterProps('all');
+  // articles
+  document.getElementById('articles').innerHTML=articles.map(a=>a.feat
+    ?`<div class="article feature reveal" onclick="openArticle('${a.slug}')"><div class="ph"><img src="${a.img}" alt="${a.t}" loading="lazy"></div><div class="txt"><span class="cat">${a.cat}</span><h3>${a.t}</h3><p style="color:var(--gray);font-size:.95rem;margin-bottom:22px">${a.ex||''}</p><span class="more">Czytaj artykuł</span></div></div>`
+    :`<div class="article reveal" onclick="openArticle('${a.slug}')"><div class="ph"><img src="${a.img}" alt="${a.t}" loading="lazy"></div><span class="cat">${a.cat}</span><h3>${a.t}</h3><span class="more">Czytaj artykuł</span></div>`).join('');
+  // privacy
+  document.getElementById('privacyBody').innerHTML=privacyText;
+  document.getElementById('year').textContent=new Date().getFullYear();
+  fixOrphans(document.body);
+  observe();
+}
+
+let tlTimer;
+function setTL(i){
+  document.querySelectorAll('.tl-step').forEach((e,j)=>e.classList.toggle('act',j===i));
+  const s=timeline[i];
+  document.getElementById('tlDetail').innerHTML=`<div class="n">Etap ${String(i+1).padStart(2,'0')} / 06</div><h3>${s.t}</h3><p>${s.d}</p>`;
+  fixOrphans(document.getElementById('tlDetail'));
+}
+
+function filterProps(f){
+  document.querySelectorAll('.filter').forEach(b=>b.classList.toggle('active',b.dataset.f===f));
+  const list=f==='all'?props:props.filter(p=>p.cat===f);
+  document.getElementById('propCards').innerHTML=list.map(cardHTML).join('');
+  fixOrphans(document.getElementById('propCards'));
+  observe();
+}
+
+/* ---------------- ARTYKUŁY ---------------- */
+const defaultTitle=document.title;
+const defaultDesc=document.querySelector('meta[name="description"]').getAttribute('content');
+function relatedHTML(list){
+  return `<div class="art-related"><h2>Powiązane artykuły</h2>`+list.map(t=>{
+    const a=articles.find(x=>x.t===t);
+    return a?`<a onclick="openArticle('${a.slug}')">${t}</a>`:`<span class="soon">${t} (wkrótce)</span>`;
+  }).join('')+`</div>`;
+}
+function openArticle(slug){
+  const a=articles.find(x=>x.slug===slug),c=articleContent[slug];
+  if(!a||!c)return;
+  document.getElementById('artCat').textContent=a.cat;
+  document.getElementById('artTitle').textContent=a.t;
+  document.getElementById('artImg').innerHTML=`<img src="${a.img}" alt="${a.t}">`;
+  document.getElementById('artBody').innerHTML=c.body
+    +`<div class="art-faq"><h2>Najczęściej zadawane pytania</h2>${c.faq.map(f=>`<h3>${f[0]}</h3><p>${f[1]}</p>`).join('')}</div>`
+    +relatedHTML(c.rel)
+    +`<div class="art-persp"><p class="eyebrow" style="margin-bottom:16px">Perspektywa NOOMA</p>${c.persp}</div>`;
+  document.title=c.metaTitle;
+  document.querySelector('meta[name="description"]').setAttribute('content',c.metaDesc);
+  document.querySelectorAll('.page').forEach(p=>p.classList.remove('active'));
+  document.getElementById('page-artykul').classList.add('active');
+  document.querySelectorAll('.menu a[data-page]').forEach(x=>x.classList.toggle('active',x.dataset.page==='redakcja'));
+  closeMenu();closeModal();
+  window.scrollTo({top:0,behavior:'instant'in window?'instant':'auto'});
+  updateHeader();
+  if(!navSilent&&location.hash!=='#'+slug)history.pushState(null,'',location.pathname+'#'+slug);
+  fixOrphans(document.getElementById('page-artykul'));
+  setTimeout(observe,40);
+}
+
+/* ---------------- ROUTING ---------------- */
+function go(page,filter){
+  document.title=defaultTitle;
+  document.querySelector('meta[name="description"]').setAttribute('content',defaultDesc);
+  document.querySelectorAll('.page').forEach(p=>p.classList.remove('active'));
+  const el=document.getElementById('page-'+page);
+  if(el)el.classList.add('active');
+  document.querySelectorAll('.menu a[data-page]').forEach(a=>a.classList.toggle('active',a.dataset.page===page));
+  closeMenu();closeModal();
+  window.scrollTo({top:0,behavior:'instant'in window?'instant':'auto'});
+  // header state: only hero pages start transparent
+  updateHeader();
+  if(page==='nieruchomosci'&&filter)setTimeout(()=>filterProps(filter),60);
+  if(page==='nieruchomosci'&&!filter)setTimeout(()=>filterProps('all'),60);
+  if(page==='kontakt')initContactForm();
+  const target='#'+page+(page==='nieruchomosci'&&filter?'/'+filter:'');
+  if(!navSilent&&location.hash!==target)history.pushState(null,'',location.pathname+target);
+  setTimeout(observe,40);
+}
+
+/* obsługa przycisku wstecz/dalej przeglądarki */
+let navSilent=false;
+window.addEventListener('popstate',()=>{
+  navSilent=true;
+  const h=decodeURIComponent((location.hash||'').replace('#',''));
+  const parts=h.split('/'),p=parts[0],f=parts[1];
+  if(p&&articleContent[p])openArticle(p);
+  else if(p&&document.getElementById('page-'+p))go(p,f);
+  else go('start');
+  navSilent=false;
+});
+
+function isHeroPage(){const a=document.querySelector('.page.active');return a&&(a.id==='page-start'||a.id==='page-manifest')}
+function updateHeader(){
+  const h=document.getElementById('header');
+  const heroH=window.innerHeight*0.6;
+  if(isHeroPage()&&window.scrollY<heroH){h.classList.add('on-hero');h.classList.remove('solid')}
+  else{h.classList.remove('on-hero');if(window.scrollY>20)h.classList.add('solid');else h.classList.remove('solid')}
+}
+window.addEventListener('scroll',updateHeader);
+window.addEventListener('resize',updateHeader);
+
+/* ---------------- MENU ---------------- */
+function toggleMenu(){document.getElementById('mobileMenu').classList.toggle('open')}
+function closeMenu(){document.getElementById('mobileMenu').classList.remove('open')}
+
+/* ---------------- MODAL ---------------- */
+function openProp(i){
+  const p=props[i];
+  document.getElementById('modalBody').innerHTML=`${p.video?`<video controls playsinline preload="metadata" poster="${p.img}" style="display:block;width:100%;max-height:65vh;background:#1d1d1b;margin-bottom:24px" src="${p.video}">Twoja przeglądarka nie obsługuje filmu.</video>`:`<img src="${p.img}" style="width:100%;aspect-ratio:16/10;object-fit:cover;margin-bottom:24px" alt="${p.title}">`}
+    ${p.galleryLabels&&!p.video&&!p.secondImg?`<p style="font-size:.75rem;margin-top:-18px">${p.galleryLabels[0]}</p>`:""}
+    ${p.secondImg?`<p style="font-size:.75rem;margin-top:-18px">Wizualizacja przykładowej aranżacji</p><img src="${p.secondImg}" style="width:100%;height:auto;margin:16px 0 6px" alt="Aktualny stan lokalu"><p style="font-size:.75rem">Aktualny stan lokalu</p>`:''}
+    <p class="eyebrow">${p.loc}</p><h2 style="margin:10px 0 16px">${p.title}</h2>
+    <p style="display:flex;gap:24px;color:var(--ink);font-weight:400;margin-bottom:20px"><span>${p.area}</span><span>${p.rooms}</span><span>${p.price}</span></p>
+    ${p.gallery?`<div class="prop-gallery">${[p.img,...p.gallery].map((src,j)=>p.galleryLabels?`<figure style="margin:0"><img src="${src}" alt="${p.galleryLabels[j]}" loading="lazy"><figcaption style="font-size:.75rem;margin-top:4px">${p.galleryLabels[j]}</figcaption></figure>`:`<img src="${src}" alt="${p.title} – zdjęcie ${j+1}" loading="lazy">`).join('')}</div>`:''}
+    ${p.descriptionHTML?`<div class="prop-description">${p.descriptionHTML}</div>`:`<p>${p.description||'Sprzedaż tej nieruchomości prowadzi NOOMA Estates. Dbamy o każdy etap procesu - od przygotowania i prezentacji oferty, przez prezentacje nieruchomości i negocjacje, aż po bezpieczną finalizację transakcji. Chcesz poznać szczegóły lub umówić prezentację?'}</p>`}
+    <a class="btn solid" style="margin-top:24px" onclick="askAbout(${i})">Zapytaj o tę nieruchomość</a>`;
+  fixOrphans(document.getElementById('modalBody'));
+  openModal();
+}
+function askAbout(i){
+  const p=props[i];
+  go('kontakt');
+  setTimeout(()=>{
+    const msg=document.getElementById('cf-msg');
+    if(msg){
+      msg.value=`Dzień dobry,\nchciałbym/chciałabym dowiedzieć się więcej o nieruchomości: „${p.title}" (${p.loc}, ${p.area}). Proszę o kontakt.`;
+      msg.focus();
+      msg.scrollIntoView({block:'center',behavior:'smooth'});
+    }
+  },120);
+}
+function openPrivacy(){go('polityka')}
+function openModal(){document.getElementById('modal').classList.add('open')}
+function closeModal(){document.querySelectorAll('#modal video').forEach(v=>v.pause());document.getElementById('modal').classList.remove('open')}
+document.getElementById('modal').addEventListener('click',e=>{if(e.target.id==='modal')closeModal()});
+
+/* ---------------- FORM ---------------- */
+const TURNSTILE_SITE_KEY='0x4AAAAAADwffSfpxEqGZKBc';
+let formTs=0,tsWidget=null,tsLoading=false;
+
+function initContactForm(){
+  formTs=Date.now();
+  if(tsWidget!==null||tsLoading)return;
+  tsLoading=true;
+  window.__tsReady=function(){
+    tsWidget=window.turnstile.render('#turnstileBox',{sitekey:TURNSTILE_SITE_KEY,theme:'light'});
+  };
+  const s=document.createElement('script');
+  s.src='https://challenges.cloudflare.com/turnstile/v0/api.js?onload=__tsReady&render=explicit';
+  s.async=true;s.defer=true;
+  document.head.appendChild(s);
+}
+
+async function submitForm(e){
+  e.preventDefault();
+  const ok=document.getElementById('formOk'),err=document.getElementById('formErr'),btn=document.getElementById('formSubmit');
+  ok.style.display='none';err.style.display='none';
+  const payload={
+    name:document.getElementById('cf-name').value.trim(),
+    email:document.getElementById('cf-email').value.trim(),
+    phone:document.getElementById('cf-phone').value.trim(),
+    message:document.getElementById('cf-msg').value.trim(),
+    rodo:document.getElementById('cf-rodo').checked,
+    website:document.getElementById('cf-website').value,
+    ts:formTs,
+    turnstile:(window.turnstile&&tsWidget!==null)?window.turnstile.getResponse(tsWidget):''
+  };
+  btn.disabled=true;btn.textContent='Wysyłanie…';
+  try{
+    const r=await fetch('/api/contact',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(payload)});
+    const d=await r.json().catch(()=>({ok:false,error:'send'}));
+    if(d.ok){
+      ok.style.display='block';
+      document.getElementById('contactForm').reset();
+      if(window.turnstile&&tsWidget!==null)window.turnstile.reset(tsWidget);
+      formTs=Date.now();
+    }else{
+      const msgs={
+        captcha:'Nie udało się potwierdzić, że nie jesteś robotem. Odśwież stronę i spróbuj ponownie.',
+        ratelimit:'Wysłano zbyt wiele wiadomości. Spróbuj ponownie za godzinę lub napisz bezpośrednio na kontakt@noomaestates.pl.',
+        timing:'Formularz został wysłany zbyt szybko. Odczekaj chwilę i spróbuj ponownie.',
+        email:'Podany adres e-mail wygląda na nieprawidłowy.'
+      };
+      err.textContent=msgs[d.error]||'Nie udało się wysłać wiadomości. Napisz do nas bezpośrednio: kontakt@noomaestates.pl.';
+      err.style.display='block';
+    }
+  }catch(_){
+    err.textContent='Brak połączenia. Sprawdź internet lub napisz bezpośrednio: kontakt@noomaestates.pl.';
+    err.style.display='block';
+  }
+  btn.disabled=false;btn.textContent='Wyślij wiadomość';
+  return false;
+}
+
+/* ---------------- OPINIE: carousel ---------------- */
+function slideQuotes(dir){
+  const q=document.getElementById('quotes');
+  const card=q.querySelector('.quote');
+  const step=card?card.getBoundingClientRect().width+30:360;
+  q.scrollBy({left:dir*step,behavior:'smooth'});
+}
+function initQuoteDrag(){
+  const q=document.getElementById('quotes');
+  if(!q||q.dataset.drag)return;q.dataset.drag='1';
+  let down=false,sx=0,sl=0,moved=0;
+  q.addEventListener('pointerdown',e=>{down=true;moved=0;sx=e.clientX;sl=q.scrollLeft;q.classList.add('drag')});
+  q.addEventListener('pointermove',e=>{if(!down)return;const d=e.clientX-sx;moved=Math.abs(d);q.scrollLeft=sl-d});
+  const end=()=>{down=false;q.classList.remove('drag')};
+  q.addEventListener('pointerup',end);q.addEventListener('pointerleave',end);
+  // prevent click after drag
+  q.addEventListener('click',e=>{if(moved>6){e.preventDefault();e.stopPropagation()}},true);
+}
+
+/* ---------------- TYPOGRAFIA (sieroty / przyimki) ---------------- */
+function fixOrphans(root){
+  if(!root)return;
+  const rx=/(^|[\s(„"])(a|i|o|u|w|z|A|I|O|U|W|Z|do|Do|na|Na|od|Od|po|Po|za|Za|ze|Ze|we|We|że|Że|to|To|nie|Nie|się) /g;
+  const walk=document.createTreeWalker(root,NodeFilter.SHOW_TEXT,{acceptNode:n=>{
+    const t=n.parentNode&&n.parentNode.nodeName;
+    if(t==='SCRIPT'||t==='STYLE')return NodeFilter.FILTER_REJECT;
+    return /\S/.test(n.nodeValue)?NodeFilter.FILTER_ACCEPT:NodeFilter.FILTER_REJECT;
+  }});
+  const nodes=[];let n;while(n=walk.nextNode())nodes.push(n);
+  nodes.forEach(node=>{
+    let v=node.nodeValue,prev;
+    do{prev=v;v=v.replace(rx,'$1$2 ')}while(v!==prev);
+    if(v!==node.nodeValue)node.nodeValue=v;
+  });
+}
+
+/* ---------------- REVEAL ---------------- */
+let io;
+function observe(){
+  if(!io)io=new IntersectionObserver(es=>{es.forEach(en=>{if(en.isIntersecting){en.target.classList.add('in');io.unobserve(en.target)}})},{threshold:.12,rootMargin:'0px 0px -8% 0px'});
+  document.querySelectorAll('.page.active .reveal:not(.in)').forEach(el=>io.observe(el));
+}
+
+const privacyText=`
+<p>Niniejsza Polityka prywatności określa zasady przetwarzania danych osobowych przekazanych przez Użytkowników w związku z korzystaniem ze strony oraz formularza kontaktowego NOOMA Estates.</p>
+<h4>1. Administrator danych</h4>
+<p>Administratorem danych osobowych jest NOOMA Estates, ul. Czapli 13e, 91-511 Łódź. Kontakt: kontakt@noomaestates.pl, tel. 502 084 237.</p>
+<h4>2. Cel i podstawa przetwarzania</h4>
+<p>Dane przetwarzamy w celu udzielenia odpowiedzi na zapytanie, kontaktu oraz przedstawienia oferty – na podstawie zgody Użytkownika oraz prawnie uzasadnionego interesu administratora (art. 6 ust. 1 lit. a i f RODO).</p>
+<h4>3. Zakres danych</h4>
+<p>Przetwarzamy dane podane w formularzu: imię i nazwisko, adres e-mail, numer telefonu oraz treść wiadomości.</p>
+<h4>4. Okres przechowywania</h4>
+<p>Dane przechowujemy przez okres niezbędny do realizacji celu kontaktu, a następnie do czasu przedawnienia ewentualnych roszczeń lub wycofania zgody.</p>
+<h4>5. Prawa Użytkownika</h4>
+<p>Użytkownik ma prawo dostępu do danych, ich sprostowania, usunięcia, ograniczenia przetwarzania, przenoszenia oraz wniesienia sprzeciwu i skargi do Prezesa UODO. Zgodę można wycofać w dowolnym momencie.</p>
+<h4>6. Pliki cookies i śledzenie</h4>
+<p>Strona nie wykorzystuje plików cookies do śledzenia, profilowania ani analityki. Nie korzystamy z narzędzi takich jak Google Analytics ani z pikseli serwisów społecznościowych. Strona pobiera czcionki z zewnętrznej biblioteki Google Fonts, co może wiązać się z przekazaniem adresu IP do serwerów Google wyłącznie w celu wyświetlenia fontów. Jeśli w przyszłości wprowadzimy narzędzia analityczne lub marketingowe, zaktualizujemy niniejszą politykę i — jeśli będzie to wymagane — poprosimy o zgodę.</p>`;
+
+/* init */
+render();
+const initial=decodeURIComponent((location.hash||'').replace('#',''));
+const initParts=initial.split('/');
+if(initial&&articleContent[initial])openArticle(initial);
+else if(initParts[0]&&document.getElementById('page-'+initParts[0]))go(initParts[0],initParts[1]);
+else updateHeader();
+</script>
+</body>
+</html>

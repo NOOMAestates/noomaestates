@@ -1,0 +1,17 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "nooma",
+  "compatibility_date": "2026-06-30",
+  "main": "src/worker.js",
+  "assets": {
+    "directory": "./public",
+    "binding": "ASSETS"
+  },
+  "vars": {
+    "MAIL_TO": "kontakt@noomaestates.pl",
+    "MAIL_FROM": "NOOMA Estates <formularz@noomaestates.pl>"
+  }
+  // Sekrety (NIE wpisywać tutaj – ustawić poleceniami):
+  //   npx wrangler secret put RESEND_API_KEY
+  //   npx wrangler secret put TURNSTILE_SECRET
+}

@@ -21,3 +21,5 @@ Strona działa w **Cloudflare** (Worker + pliki statyczne). Każda zmiana zapisa
 **Nie wklejaj zdjęć do `index.html` w formie tekstu (`data:image/...;base64`)** – plik robi się wtedy ogromny, strona ładuje się wolno, a każda drobna zmiana tekstu oznacza ponowne wysyłanie wszystkich zdjęć. Pojedynczy plik nie może przekraczać 25 MB.
 
 Prosząc czat AI o zmianę, dołącz `index.html` i napisz np.: *„dodaj nową ofertę, zdjęcia będą w `assets/img/oferta-dom-zgierz-01.jpg` … `-05.jpg`”*.
+
+**Pełna instrukcja krok po kroku, z gotowym promptem dla czatu AI: [INSTRUKCJA.md](INSTRUKCJA.md)**
